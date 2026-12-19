@@ -1,0 +1,11 @@
+{
+  "groupId": "dev.rivergate",
+  "artifactId": "rivergate-sdk",
+  "artifactVersion": "0.1.0",
+  "apiPackage": "dev.rivergate.sdk.api",
+  "modelPackage": "dev.rivergate.sdk.model",
+  "invokerPackage": "dev.rivergate.sdk",
+  "library": "okhttp-gson",
+  "useJakartaEe": true,
+  "hideGenerationTimestamp": true
+}
