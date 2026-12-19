@@ -40,6 +40,7 @@ paths:
     get:
       tags: [HORUS PKI]
       operationId: getACMEHTTP01Challenge
+      summary: Get acmehttp 01 challenge
       description: Public, short-lived HTTP-01 key authorization. DNS-01 and TLS-ALPN-01 do not use this endpoint.
       responses:
         '200':
@@ -335,6 +336,7 @@ paths:
     post:
       tags: [Authentication]
       operationId: changeLocalAdministratorPassword
+      summary: Change local administrator password
       security:
         - BrowserSession: []
       parameters:
@@ -357,6 +359,7 @@ paths:
     get:
       tags: [Authentication]
       operationId: getOIDCProviderConfiguration
+      summary: Get OIDC provider configuration
       security:
         - BrowserSession: []
       responses:
@@ -365,6 +368,7 @@ paths:
     put:
       tags: [Authentication]
       operationId: configureOIDCProvider
+      summary: Configure OIDC provider
       security:
         - BrowserSession: []
       parameters:
@@ -403,6 +407,7 @@ paths:
     get:
       tags: [Authentication]
       operationId: listRivergateIdentities
+      summary: List rivergate identities
       security:
         - BrowserSession: []
       responses:
@@ -412,6 +417,7 @@ paths:
     post:
       tags: [Authentication]
       operationId: grantOIDCSystemAdministrator
+      summary: Grant OIDC system administrator
       security:
         - BrowserSession: []
       parameters:
@@ -428,6 +434,7 @@ paths:
     put:
       tags: [Authentication]
       operationId: setOIDCIdentityStatus
+      summary: Set OIDC identity status
       security:
         - BrowserSession: []
       parameters:
@@ -486,6 +493,7 @@ paths:
     post:
       tags: [Authentication]
       operationId: logoutBrowserSession
+      summary: Logout browser session
       security:
         - BrowserSession: []
       parameters:
@@ -546,6 +554,7 @@ paths:
     delete:
       tags: [Authentication]
       operationId: revokeAPIToken
+      summary: Revoke API token
       security:
         - BrowserSession: []
       parameters:
@@ -701,12 +710,14 @@ paths:
     get:
       tags: [Organizations]
       operationId: listOrganizations
+      summary: List organizations
       responses:
         '200': { $ref: '#/components/responses/Items' }
         '401': { $ref: '#/components/responses/Unauthorized' }
     post:
       tags: [Organizations]
       operationId: createOrganization
+      summary: Create organization
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/OrganizationInput' }
       responses:
@@ -717,12 +728,14 @@ paths:
     get:
       tags: [Organizations]
       operationId: getOrganization
+      summary: Get organization
       responses:
         '200': { $ref: '#/components/responses/Resource' }
         '404': { $ref: '#/components/responses/NotFound' }
     put:
       tags: [Organizations]
       operationId: updateOrganization
+      summary: Update organization
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/OrganizationUpdate' }
       responses:
@@ -745,11 +758,13 @@ paths:
     get:
       tags: [Organizations]
       operationId: listMembers
+      summary: List members
       responses:
         '200': { $ref: '#/components/responses/Items' }
     post:
       tags: [Organizations]
       operationId: grantMember
+      summary: Grant member
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       description: The machine role is membership-only and grants no actions. Machine identities must use this role and receive separate narrow scoped policies. Human identities cannot use the machine role.
       requestBody:
@@ -772,6 +787,7 @@ paths:
     delete:
       tags: [Organizations]
       operationId: revokeMember
+      summary: Revoke member
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       responses:
         '204': { description: Membership suspended }
@@ -781,6 +797,7 @@ paths:
     get:
       tags: [Organizations]
       operationId: listPolicyBindings
+      summary: List policy bindings
       parameters:
         - { name: scope_type, in: query, schema: { type: string } }
         - { name: scope_id, in: query, schema: { type: string } }
@@ -789,6 +806,7 @@ paths:
     post:
       tags: [Organizations]
       operationId: grantPolicyBinding
+      summary: Grant policy binding
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody:
         required: true
@@ -815,6 +833,7 @@ paths:
     delete:
       tags: [Organizations]
       operationId: revokePolicyBinding
+      summary: Revoke policy binding
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       responses:
         '204': { description: Policy binding revoked }
@@ -1316,7 +1335,7 @@ paths:
       summary: List dynamic credential providers
       description: Requires project metadata access. Provider credentials are never returned.
       responses:
-        '200': { $ref: '#/components/responses/Items' }
+        '200': { $ref: '#/components/responses/DynamicCredentialProviders' }
         '403': { $ref: '#/components/responses/Forbidden' }
         '503': { $ref: '#/components/responses/Unavailable' }
     post:
@@ -1356,7 +1375,7 @@ paths:
                   required: [provider_type, uri, mongo_database, mongo_roles]
                   properties:
                     provider_type: { type: string, const: mongodb }
-                    uri: { type: string, format: password, writeOnly: true, maxLength: 8192, description: MongoDB administrative connection URI for a deployment supporting createUser, updateUser and dropUser. Must use verified TLS and match DYNAMIC_CREDENTIAL_ALLOWED_TARGETS. Encrypted at rest and never returned. }
+                    uri: { type: string, format: password, writeOnly: true, maxLength: 8192, description: "MongoDB administrative connection URI for a deployment supporting createUser, updateUser and dropUser. Must use verified TLS and match DYNAMIC_CREDENTIAL_ALLOWED_TARGETS. Encrypted at rest and never returned." }
                     mongo_database: { type: string, minLength: 1, maxLength: 63 }
                     mongo_roles: { type: array, minItems: 1, maxItems: 2, uniqueItems: true, items: { type: string, enum: [read, readWrite] } }
                 - type: object
@@ -1491,6 +1510,7 @@ paths:
     get:
       tags: [HORUS PKI]
       operationId: listCertificateAuthorities
+      summary: List certificate authorities
       responses:
         '200':
           description: Certificate authorities
@@ -1506,6 +1526,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: createRootCertificateAuthority
+      summary: Create root certificate authority
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/HORUSCAInput' }
       responses:
@@ -1525,6 +1546,7 @@ paths:
     get:
       tags: [HORUS PKI]
       operationId: listCertificateDiscoveryTargets
+      summary: List certificate discovery targets
       responses:
         '200':
           description: Certificate discovery targets
@@ -1540,6 +1562,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: createCertificateDiscoveryTarget
+      summary: Create certificate discovery target
       description: Registers an exact host and port for scheduled TLS certificate inspection. The scanner performs a TLS handshake only and sends no application data.
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody:
@@ -1573,6 +1596,7 @@ paths:
     delete:
       tags: [HORUS PKI]
       operationId: deleteCertificateDiscoveryTarget
+      summary: Delete certificate discovery target
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       responses:
         '204': { description: Discovery target and observation removed }
@@ -1586,6 +1610,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: importExternalCertificateAuthority
+      summary: Import external certificate authority
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody:
         required: true
@@ -1609,6 +1634,7 @@ paths:
     put:
       tags: [HORUS PKI]
       operationId: configureExternalCAESTEnrollment
+      summary: Configure external caest enrollment
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody:
         required: true
@@ -1629,6 +1655,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: createIntermediateCertificateAuthority
+      summary: Create intermediate certificate authority
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/HORUSCAInput' }
       responses:
@@ -1650,6 +1677,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: createOfflineIntermediateRequest
+      summary: Create offline intermediate request
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/HORUSCAInput' }
       responses:
@@ -1667,6 +1695,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: importOfflineIntermediateCertificate
+      summary: Import offline intermediate certificate
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody:
         required: true
@@ -1691,6 +1720,7 @@ paths:
     get:
       tags: [HORUS PKI]
       operationId: listPendingCARequests
+      summary: List pending CA requests
       responses:
         '200':
           description: Pending offline CA signing requests
@@ -1711,6 +1741,7 @@ paths:
     put:
       tags: [HORUS PKI]
       operationId: setCertificateAuthorityStatus
+      summary: Set certificate authority status
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody:
         required: true
@@ -1732,6 +1763,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: destroyCertificateAuthorityKey
+      summary: Destroy certificate authority key
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       responses:
         '204': { description: Encrypted CA private key destroyed; public certificate inventory retained }
@@ -1747,6 +1779,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: rolloverIntermediateCA
+      summary: Rollover intermediate CA
       description: Creates a new intermediate under the same parent and disables issuance from the old intermediate. Previously issued leaf certificates retain their old chain.
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/HORUSCAInput' }
@@ -1769,6 +1802,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: rolloverRootCA
+      summary: Rollover root CA
       description: Creates an independent replacement root, links it to the previous root, and disables issuance throughout the old CA hierarchy. Existing certificate chains are unchanged; the operator distributes the replacement root to relying parties out of band. The new root is not cross-signed by the previous one.
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/HORUSCAInput' }
@@ -1791,6 +1825,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: recoverCompromisedCA
+      summary: Recover compromised CA
       description: Revokes the CA and descendants, revokes their leaf certificates, destroys managed descendant signing keys, and republishes the parent CRL when available. A compromised root still requires out-of-band trust-store replacement.
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       responses:
@@ -1806,6 +1841,7 @@ paths:
     get:
       tags: [HORUS PKI]
       operationId: listCertificates
+      summary: List certificates
       responses:
         '200':
           description: Issued certificate inventory
@@ -1826,6 +1862,7 @@ paths:
     get:
       tags: [HORUS PKI]
       operationId: getCertificate
+      summary: Get certificate
       responses:
         '200':
           description: Public X.509 certificate and lifecycle metadata
@@ -1843,6 +1880,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: issueCertificate
+      summary: Issue certificate
       description: Workload identities may call this operation with certificate.issue permission; CA private keys are never returned.
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody:
@@ -1869,6 +1907,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: bulkIssueCertificates
+      summary: Bulk issue certificates
       description: Issues up to 20 CSRs independently and returns one result for each request. The operation is partially successful when some CSR or policy checks fail.
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody:
@@ -1892,6 +1931,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: bulkRenewCertificates
+      summary: Bulk renew certificates
       description: Renews up to 20 certificates independently using replacement CSRs supplied by their key holders.
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody:
@@ -1915,6 +1955,7 @@ paths:
     get:
       tags: [HORUS PKI]
       operationId: listACMEAccounts
+      summary: List ACME accounts
       responses:
         '200':
           description: Configured ACME accounts
@@ -1930,6 +1971,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: createACMEAccount
+      summary: Create ACME account
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody:
         required: true
@@ -1953,6 +1995,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: rolloverACMEAccountKey
+      summary: Rollover ACME account key
       description: Creates a replacement protected key, rolls the registered ACME account key, and retains a recoverable pending key reference across interruptions.
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       responses:
@@ -1968,6 +2011,7 @@ paths:
     get:
       tags: [HORUS PKI]
       operationId: listDNSProviders
+      summary: List DNS providers
       responses:
         '200':
           description: Configured DNS providers
@@ -1987,6 +2031,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: configureDNSProvider
+      summary: Configure DNS provider
       parameters:
         - { name: providerType, in: path, required: true, schema: { type: string, enum: [cloudflare, route53, gcloud, azuredns] } }
         - { $ref: '#/components/parameters/CSRFToken' }
@@ -2012,6 +2057,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: issueACMECertificateHTTP01OrTLSALPN01
+      summary: Issue ACME certificate HTTP 01 or tlsalpn 01
       description: Issues using HTTP-01 or TLS-ALPN-01. HTTP-01 requires public routing of /.well-known/acme-challenge/ to HORUS. TLS-ALPN-01 requires HORUS_TLS_ALPN_ADDR to receive public TCP/443 challenge connections.
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/HORUSIssueInput' }
@@ -2034,6 +2080,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: renewACMECertificateHTTP01OrTLSALPN01
+      summary: Renew ACME certificate HTTP 01 or tlsalpn 01
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/HORUSIssueInput' }
       responses:
@@ -2056,6 +2103,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: issueACMECertificate
+      summary: Issue ACME certificate
       description: DNS-01 issuance uses a configured provider; the API token remains an ANUBIS secret.
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/HORUSIssueInput' }
@@ -2079,6 +2127,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: renewACMECertificate
+      summary: Renew ACME certificate
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/HORUSIssueInput' }
       responses:
@@ -2100,6 +2149,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: renewCertificate
+      summary: Renew certificate
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/HORUSIssueInput' }
       responses:
@@ -2121,6 +2171,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: revokeCertificate
+      summary: Revoke certificate
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody:
         required: true
@@ -2138,6 +2189,7 @@ paths:
     get:
       tags: [HORUS PKI]
       operationId: getPublicCACertificate
+      summary: Get public CA certificate
       security: []
       parameters: [{ name: ca, in: path, required: true, schema: { type: string } }]
       responses:
@@ -2147,6 +2199,7 @@ paths:
     get:
       tags: [HORUS PKI]
       operationId: getCertificateRevocationList
+      summary: Get certificate revocation list
       security: []
       parameters: [{ name: ca, in: path, required: true, schema: { type: string } }]
       responses:
@@ -2157,6 +2210,7 @@ paths:
     post:
       tags: [HORUS PKI]
       operationId: checkCertificateOCSPStatus
+      summary: Check certificate OCSP status
       security: []
       parameters: [{ name: ca, in: path, required: true, schema: { type: string } }]
       requestBody:
@@ -2173,11 +2227,13 @@ paths:
     get:
       tags: [Projects]
       operationId: listProjects
+      summary: List projects
       responses:
         '200': { $ref: '#/components/responses/Items' }
     post:
       tags: [Projects]
       operationId: createProject
+      summary: Create project
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/JSON' }
       responses:
@@ -2190,12 +2246,14 @@ paths:
     get:
       tags: [Projects]
       operationId: getProject
+      summary: Get project
       responses:
         '200': { $ref: '#/components/responses/Resource' }
         '404': { $ref: '#/components/responses/NotFound' }
     put:
       tags: [Projects]
       operationId: updateProject
+      summary: Update project
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/JSON' }
       responses:
@@ -2204,6 +2262,7 @@ paths:
     delete:
       tags: [Projects]
       operationId: deleteProject
+      summary: Delete project
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       responses:
         '204': { description: Project soft-deleted }
@@ -2215,11 +2274,13 @@ paths:
     get:
       tags: [Environments]
       operationId: listEnvironments
+      summary: List environments
       responses:
         '200': { $ref: '#/components/responses/Items' }
     post:
       tags: [Environments]
       operationId: createEnvironment
+      summary: Create environment
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/JSON' }
       responses:
@@ -2233,12 +2294,14 @@ paths:
     get:
       tags: [Environments]
       operationId: getEnvironment
+      summary: Get environment
       responses:
         '200': { $ref: '#/components/responses/Resource' }
         '404': { $ref: '#/components/responses/NotFound' }
     put:
       tags: [Environments]
       operationId: updateEnvironment
+      summary: Update environment
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/JSON' }
       responses:
@@ -2247,6 +2310,7 @@ paths:
     delete:
       tags: [Environments]
       operationId: deleteEnvironment
+      summary: Delete environment
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       responses:
         '204': { description: Environment soft-deleted }
@@ -2259,6 +2323,7 @@ paths:
     get:
       tags: [ANUBIS Secrets]
       operationId: listSecrets
+      summary: List secrets
       parameters:
         - { name: cursor, in: query, schema: { type: string } }
         - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 100 } }
@@ -2267,6 +2332,7 @@ paths:
     post:
       tags: [ANUBIS Secrets]
       operationId: createSecret
+      summary: Create secret
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/SecretInput' }
       responses:
@@ -2281,12 +2347,14 @@ paths:
     get:
       tags: [ANUBIS Secrets]
       operationId: getSecretMetadata
+      summary: Get secret metadata
       responses:
         '200': { $ref: '#/components/responses/Resource' }
         '404': { $ref: '#/components/responses/NotFound' }
     put:
       tags: [ANUBIS Secrets]
       operationId: updateSecret
+      summary: Update secret
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/SecretInput' }
       responses:
@@ -2295,6 +2363,7 @@ paths:
     delete:
       tags: [ANUBIS Secrets]
       operationId: deleteSecret
+      summary: Delete secret
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       responses:
         '204': { description: Secret soft-deleted }
@@ -2308,12 +2377,14 @@ paths:
     get:
       tags: [ANUBIS Secrets]
       operationId: getSecretRotationPolicy
+      summary: Get secret rotation policy
       responses:
         '200': { description: Rotation schedule, content: { application/json: { schema: { $ref: '#/components/schemas/SecretRotationPolicy' } } } }
         '404': { $ref: '#/components/responses/NotFound' }
     put:
       tags: [ANUBIS Secrets]
       operationId: setSecretRotationPolicy
+      summary: Set secret rotation policy
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody: { $ref: '#/components/requestBodies/SecretRotationPolicy' }
       responses:
@@ -2323,6 +2394,7 @@ paths:
     delete:
       tags: [ANUBIS Secrets]
       operationId: deleteSecretRotationPolicy
+      summary: Delete secret rotation policy
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       responses:
         '204': { description: Rotation schedule removed and pending request cancelled }
@@ -2336,6 +2408,7 @@ paths:
     get:
       tags: [ANUBIS Secrets]
       operationId: listSecretRotationRequests
+      summary: List secret rotation requests
       responses:
         '200':
           description: Recent rotation requests for this secret
@@ -2358,6 +2431,7 @@ paths:
     get:
       tags: [ANUBIS Secrets]
       operationId: listSecretVersions
+      summary: List secret versions
       parameters:
         - { name: before, in: query, schema: { type: integer, minimum: 1 } }
         - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 100 } }
@@ -2376,6 +2450,7 @@ paths:
     get:
       tags: [ANUBIS Secrets]
       operationId: readSecretVersion
+      summary: Read secret version
       responses:
         '200':
           description: Secret value after the durable read audit commits
@@ -2393,6 +2468,7 @@ paths:
     get:
       tags: [ANUBIS Secrets]
       operationId: readCurrentSecretValue
+      summary: Read current secret value
       responses:
         '200':
           description: Current secret value after the durable read audit commits
@@ -2410,6 +2486,7 @@ paths:
     post:
       tags: [ANUBIS Secrets]
       operationId: rollbackSecret
+      summary: Rollback secret
       parameters: [{ $ref: '#/components/parameters/CSRFToken' }]
       requestBody:
         required: true
@@ -2649,7 +2726,7 @@ components:
         name: { type: string, minLength: 1, maxLength: 128 }
         environment_id: { type: string }
         secret_id: { type: string }
-        zone_id: { type: string, maxLength: 256, description: Required for Cloudflare, Route 53 and Google Cloud DNS. Azure DNS uses zone_name. }
+        zone_id: { type: string, maxLength: 256, description: "Required for Cloudflare, Route 53 and Google Cloud DNS. Azure DNS uses zone_name." }
         zone_name: { type: string, format: hostname }
     HORUSDNSProvider:
       type: object
@@ -3040,6 +3117,13 @@ components:
         status: { type: string, enum: [active, disabled] }
         created_at: { type: string, format: date-time }
         updated_at: { type: string, format: date-time }
+    DynamicCredentialProviderList:
+      type: object
+      required: [items]
+      properties:
+        items:
+          type: array
+          items: { $ref: '#/components/schemas/DynamicCredentialProvider' }
     DynamicCredentialLease:
       type: object
       required: [id, organization_id, project_id, provider_id, principal_id, status, expires_at, created_at, updated_at]
@@ -3209,6 +3293,11 @@ components:
       content:
         application/json:
           schema: { type: object, properties: { items: { type: array, items: { type: object, additionalProperties: true } }, next_cursor: { type: string } } }
+    DynamicCredentialProviders:
+      description: Dynamic credential provider metadata; target credentials are never returned.
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/DynamicCredentialProviderList' }
     Resource:
       description: Resource metadata
       content:

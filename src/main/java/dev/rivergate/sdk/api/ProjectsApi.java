@@ -161,7 +161,7 @@ public class ProjectsApi {
     }
 
     /**
-     * 
+     * Create project
      * 
      * @param organization  (required)
      * @param requestBody  (required)
@@ -182,7 +182,7 @@ public class ProjectsApi {
     }
 
     /**
-     * 
+     * Create project
      * 
      * @param organization  (required)
      * @param requestBody  (required)
@@ -204,7 +204,7 @@ public class ProjectsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Create project (asynchronously)
      * 
      * @param organization  (required)
      * @param requestBody  (required)
@@ -311,7 +311,7 @@ public class ProjectsApi {
     }
 
     /**
-     * 
+     * Delete project
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -330,7 +330,7 @@ public class ProjectsApi {
     }
 
     /**
-     * 
+     * Delete project
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -351,7 +351,7 @@ public class ProjectsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Delete project (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -610,7 +610,7 @@ public class ProjectsApi {
     }
 
     /**
-     * 
+     * Get project
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -630,7 +630,7 @@ public class ProjectsApi {
     }
 
     /**
-     * 
+     * Get project
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -651,7 +651,7 @@ public class ProjectsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Get project (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1077,7 +1077,7 @@ public class ProjectsApi {
     }
 
     /**
-     * 
+     * List projects
      * 
      * @param organization  (required)
      * @return InlineObject
@@ -1095,7 +1095,7 @@ public class ProjectsApi {
     }
 
     /**
-     * 
+     * List projects
      * 
      * @param organization  (required)
      * @return ApiResponse&lt;InlineObject&gt;
@@ -1114,7 +1114,7 @@ public class ProjectsApi {
     }
 
     /**
-     *  (asynchronously)
+     * List projects (asynchronously)
      * 
      * @param organization  (required)
      * @param _callback The callback to be executed when the API call finishes
@@ -1542,7 +1542,7 @@ public class ProjectsApi {
     }
 
     /**
-     * 
+     * Update project
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1564,7 +1564,7 @@ public class ProjectsApi {
     }
 
     /**
-     * 
+     * Update project
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1587,7 +1587,7 @@ public class ProjectsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Update project (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)

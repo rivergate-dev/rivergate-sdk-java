@@ -29,8 +29,8 @@ import java.io.IOException;
 
 import dev.rivergate.sdk.model.DynamicCredentialLease;
 import dev.rivergate.sdk.model.DynamicCredentialLeaseItems;
+import dev.rivergate.sdk.model.DynamicCredentialProviderList;
 import dev.rivergate.sdk.model.Error;
-import dev.rivergate.sdk.model.InlineObject;
 import dev.rivergate.sdk.model.IssueDynamicCredentialRequest;
 import dev.rivergate.sdk.model.IssuedDynamicCredential;
 import dev.rivergate.sdk.model.RegisterDynamicCredentialProviderRequest;
@@ -597,7 +597,7 @@ public class AnubisDynamicCredentialsApi {
      <table border="1">
        <caption>Response Details</caption>
         <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
-        <tr><td> 200 </td><td> Collection result </td><td>  -  </td></tr>
+        <tr><td> 200 </td><td> Dynamic credential provider metadata; target credentials are never returned. </td><td>  -  </td></tr>
         <tr><td> 403 </td><td> Authentication succeeded but the operation is not authorized </td><td>  -  </td></tr>
         <tr><td> 503 </td><td> Dependency unavailable or durable operation could not commit </td><td>  -  </td></tr>
      </table>
@@ -669,19 +669,19 @@ public class AnubisDynamicCredentialsApi {
      * Requires project metadata access. Provider credentials are never returned.
      * @param organization  (required)
      * @param project  (required)
-     * @return InlineObject
+     * @return DynamicCredentialProviderList
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
      * @http.response.details
      <table border="1">
        <caption>Response Details</caption>
         <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
-        <tr><td> 200 </td><td> Collection result </td><td>  -  </td></tr>
+        <tr><td> 200 </td><td> Dynamic credential provider metadata; target credentials are never returned. </td><td>  -  </td></tr>
         <tr><td> 403 </td><td> Authentication succeeded but the operation is not authorized </td><td>  -  </td></tr>
         <tr><td> 503 </td><td> Dependency unavailable or durable operation could not commit </td><td>  -  </td></tr>
      </table>
      */
-    public InlineObject listDynamicCredentialProviders(@jakarta.annotation.Nonnull String organization, @jakarta.annotation.Nonnull String project) throws ApiException {
-        ApiResponse<InlineObject> localVarResp = listDynamicCredentialProvidersWithHttpInfo(organization, project);
+    public DynamicCredentialProviderList listDynamicCredentialProviders(@jakarta.annotation.Nonnull String organization, @jakarta.annotation.Nonnull String project) throws ApiException {
+        ApiResponse<DynamicCredentialProviderList> localVarResp = listDynamicCredentialProvidersWithHttpInfo(organization, project);
         return localVarResp.getData();
     }
 
@@ -690,20 +690,20 @@ public class AnubisDynamicCredentialsApi {
      * Requires project metadata access. Provider credentials are never returned.
      * @param organization  (required)
      * @param project  (required)
-     * @return ApiResponse&lt;InlineObject&gt;
+     * @return ApiResponse&lt;DynamicCredentialProviderList&gt;
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
      * @http.response.details
      <table border="1">
        <caption>Response Details</caption>
         <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
-        <tr><td> 200 </td><td> Collection result </td><td>  -  </td></tr>
+        <tr><td> 200 </td><td> Dynamic credential provider metadata; target credentials are never returned. </td><td>  -  </td></tr>
         <tr><td> 403 </td><td> Authentication succeeded but the operation is not authorized </td><td>  -  </td></tr>
         <tr><td> 503 </td><td> Dependency unavailable or durable operation could not commit </td><td>  -  </td></tr>
      </table>
      */
-    public ApiResponse<InlineObject> listDynamicCredentialProvidersWithHttpInfo(@jakarta.annotation.Nonnull String organization, @jakarta.annotation.Nonnull String project) throws ApiException {
+    public ApiResponse<DynamicCredentialProviderList> listDynamicCredentialProvidersWithHttpInfo(@jakarta.annotation.Nonnull String organization, @jakarta.annotation.Nonnull String project) throws ApiException {
         okhttp3.Call localVarCall = listDynamicCredentialProvidersValidateBeforeCall(organization, project, null);
-        Type localVarReturnType = new TypeToken<InlineObject>(){}.getType();
+        Type localVarReturnType = new TypeToken<DynamicCredentialProviderList>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
 
@@ -719,15 +719,15 @@ public class AnubisDynamicCredentialsApi {
      <table border="1">
        <caption>Response Details</caption>
         <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
-        <tr><td> 200 </td><td> Collection result </td><td>  -  </td></tr>
+        <tr><td> 200 </td><td> Dynamic credential provider metadata; target credentials are never returned. </td><td>  -  </td></tr>
         <tr><td> 403 </td><td> Authentication succeeded but the operation is not authorized </td><td>  -  </td></tr>
         <tr><td> 503 </td><td> Dependency unavailable or durable operation could not commit </td><td>  -  </td></tr>
      </table>
      */
-    public okhttp3.Call listDynamicCredentialProvidersAsync(@jakarta.annotation.Nonnull String organization, @jakarta.annotation.Nonnull String project, final ApiCallback<InlineObject> _callback) throws ApiException {
+    public okhttp3.Call listDynamicCredentialProvidersAsync(@jakarta.annotation.Nonnull String organization, @jakarta.annotation.Nonnull String project, final ApiCallback<DynamicCredentialProviderList> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = listDynamicCredentialProvidersValidateBeforeCall(organization, project, _callback);
-        Type localVarReturnType = new TypeToken<InlineObject>(){}.getType();
+        Type localVarReturnType = new TypeToken<DynamicCredentialProviderList>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
     }

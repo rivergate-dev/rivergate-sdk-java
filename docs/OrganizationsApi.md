@@ -4,27 +4,27 @@ All URIs are relative to *https://localhost:8080*
 
 | Method | HTTP request | Description |
 |------------- | ------------- | -------------|
-| [**createOrganization**](OrganizationsApi.md#createOrganization) | **POST** /api/v1/organizations |  |
-| [**getOrganization**](OrganizationsApi.md#getOrganization) | **GET** /api/v1/organizations/{organization} |  |
+| [**createOrganization**](OrganizationsApi.md#createOrganization) | **POST** /api/v1/organizations | Create organization |
+| [**getOrganization**](OrganizationsApi.md#getOrganization) | **GET** /api/v1/organizations/{organization} | Get organization |
 | [**getOrganizationKeyRotation**](OrganizationsApi.md#getOrganizationKeyRotation) | **GET** /api/v1/organizations/{organization}/key-rotations/{job} | Read organization-key rotation status |
-| [**grantMember**](OrganizationsApi.md#grantMember) | **POST** /api/v1/organizations/{organization}/members |  |
-| [**grantPolicyBinding**](OrganizationsApi.md#grantPolicyBinding) | **POST** /api/v1/organizations/{organization}/policies |  |
-| [**listMembers**](OrganizationsApi.md#listMembers) | **GET** /api/v1/organizations/{organization}/members |  |
+| [**grantMember**](OrganizationsApi.md#grantMember) | **POST** /api/v1/organizations/{organization}/members | Grant member |
+| [**grantPolicyBinding**](OrganizationsApi.md#grantPolicyBinding) | **POST** /api/v1/organizations/{organization}/policies | Grant policy binding |
+| [**listMembers**](OrganizationsApi.md#listMembers) | **GET** /api/v1/organizations/{organization}/members | List members |
 | [**listOrganizationAuditEvents**](OrganizationsApi.md#listOrganizationAuditEvents) | **GET** /api/v1/organizations/{organization}/audit | List security audit events for an organization |
 | [**listOrganizationKeyMetadata**](OrganizationsApi.md#listOrganizationKeyMetadata) | **GET** /api/v1/organizations/{organization}/keys | List non-secret key metadata for an organization |
-| [**listOrganizations**](OrganizationsApi.md#listOrganizations) | **GET** /api/v1/organizations |  |
-| [**listPolicyBindings**](OrganizationsApi.md#listPolicyBindings) | **GET** /api/v1/organizations/{organization}/policies |  |
-| [**revokeMember**](OrganizationsApi.md#revokeMember) | **DELETE** /api/v1/organizations/{organization}/members/{principal} |  |
-| [**revokePolicyBinding**](OrganizationsApi.md#revokePolicyBinding) | **DELETE** /api/v1/organizations/{organization}/policies/{binding} |  |
+| [**listOrganizations**](OrganizationsApi.md#listOrganizations) | **GET** /api/v1/organizations | List organizations |
+| [**listPolicyBindings**](OrganizationsApi.md#listPolicyBindings) | **GET** /api/v1/organizations/{organization}/policies | List policy bindings |
+| [**revokeMember**](OrganizationsApi.md#revokeMember) | **DELETE** /api/v1/organizations/{organization}/members/{principal} | Revoke member |
+| [**revokePolicyBinding**](OrganizationsApi.md#revokePolicyBinding) | **DELETE** /api/v1/organizations/{organization}/policies/{binding} | Revoke policy binding |
 | [**startOrganizationKeyRotation**](OrganizationsApi.md#startOrganizationKeyRotation) | **POST** /api/v1/organizations/{organization}/key-rotations | Start or resume organization KEK rewrapping |
-| [**updateOrganization**](OrganizationsApi.md#updateOrganization) | **PUT** /api/v1/organizations/{organization} |  |
+| [**updateOrganization**](OrganizationsApi.md#updateOrganization) | **PUT** /api/v1/organizations/{organization} | Update organization |
 
 
 <a id="createOrganization"></a>
 # **createOrganization**
 > Map&lt;String, Object&gt; createOrganization(createOrganizationRequest, xCSRFToken)
 
-
+Create organization
 
 ### Example
 ```java
@@ -98,7 +98,7 @@ public class Example {
 # **getOrganization**
 > Map&lt;String, Object&gt; getOrganization(organization)
 
-
+Get organization
 
 ### Example
 ```java
@@ -246,7 +246,7 @@ public class Example {
 # **grantMember**
 > grantMember(organization, grantMemberRequest, xCSRFToken)
 
-
+Grant member
 
 The machine role is membership-only and grants no actions. Machine identities must use this role and receive separate narrow scoped policies. Human identities cannot use the machine role.
 
@@ -323,7 +323,7 @@ null (empty response body)
 # **grantPolicyBinding**
 > Map&lt;String, Object&gt; grantPolicyBinding(organization, grantPolicyBindingRequest, xCSRFToken)
 
-
+Grant policy binding
 
 ### Example
 ```java
@@ -399,7 +399,7 @@ public class Example {
 # **listMembers**
 > InlineObject listMembers(organization)
 
-
+List members
 
 ### Example
 ```java
@@ -625,7 +625,7 @@ public class Example {
 # **listOrganizations**
 > InlineObject listOrganizations()
 
-
+List organizations
 
 ### Example
 ```java
@@ -693,7 +693,7 @@ This endpoint does not need any parameter.
 # **listPolicyBindings**
 > InlineObject listPolicyBindings(organization, scopeType, scopeId)
 
-
+List policy bindings
 
 ### Example
 ```java
@@ -768,7 +768,7 @@ public class Example {
 # **revokeMember**
 > revokeMember(organization, principal, xCSRFToken)
 
-
+Revoke member
 
 ### Example
 ```java
@@ -843,7 +843,7 @@ null (empty response body)
 # **revokePolicyBinding**
 > revokePolicyBinding(organization, binding, xCSRFToken)
 
-
+Revoke policy binding
 
 ### Example
 ```java
@@ -995,7 +995,7 @@ public class Example {
 # **updateOrganization**
 > Map&lt;String, Object&gt; updateOrganization(organization, updateOrganizationRequest, xCSRFToken)
 
-
+Update organization
 
 ### Example
 ```java

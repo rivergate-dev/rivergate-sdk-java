@@ -8,7 +8,7 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**providerType** | [**ProviderTypeEnum**](#ProviderTypeEnum) |  |  |
-|**uri** | **String** | MongoDB administrative connection URI for a deployment supporting createUser |  |
+|**uri** | **String** | MongoDB administrative connection URI for a deployment supporting createUser, updateUser and dropUser. Must use verified TLS and match DYNAMIC_CREDENTIAL_ALLOWED_TARGETS. Encrypted at rest and never returned. |  |
 |**mongoDatabase** | **String** |  |  |
 |**mongoRoles** | [**Set&lt;MongoRolesEnum&gt;**](#Set&lt;MongoRolesEnum&gt;) |  |  |
 

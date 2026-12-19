@@ -16,7 +16,7 @@
 |**tls** | **Boolean** |  |  [optional] |
 |**keyPrefix** | **String** | Every issued Redis ACL user is restricted to keys beginning with this prefix. |  |
 |**commands** | [**Set&lt;CommandsEnum&gt;**](#Set&lt;CommandsEnum&gt;) |  |  [optional] |
-|**uri** | **String** | MongoDB administrative connection URI for a deployment supporting createUser |  |
+|**uri** | **String** | MongoDB administrative connection URI for a deployment supporting createUser, updateUser and dropUser. Must use verified TLS and match DYNAMIC_CREDENTIAL_ALLOWED_TARGETS. Encrypted at rest and never returned. |  |
 |**mongoDatabase** | **String** |  |  |
 |**mongoRoles** | [**Set&lt;MongoRolesEnum&gt;**](#Set&lt;MongoRolesEnum&gt;) |  |  |
 |**mysqlDsn** | **String** | MySQL connection DSN using verified tls&#x3D;true and a DYNAMIC_CREDENTIAL_ALLOWED_TARGETS host; encrypted at rest and never returned. |  |

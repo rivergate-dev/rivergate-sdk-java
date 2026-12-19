@@ -4,49 +4,49 @@ All URIs are relative to *https://localhost:8080*
 
 | Method | HTTP request | Description |
 |------------- | ------------- | -------------|
-| [**bulkIssueCertificates**](HorusPkiApi.md#bulkIssueCertificates) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/certificates/bulk |  |
-| [**bulkRenewCertificates**](HorusPkiApi.md#bulkRenewCertificates) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificates/bulk-renew |  |
-| [**checkCertificateOCSPStatus**](HorusPkiApi.md#checkCertificateOCSPStatus) | **POST** /api/v1/public/certificate-authorities/{ca}/ocsp |  |
-| [**configureDNSProvider**](HorusPkiApi.md#configureDNSProvider) | **POST** /api/v1/organizations/{organization}/projects/{project}/dns-providers/{providerType} |  |
-| [**configureExternalCAESTEnrollment**](HorusPkiApi.md#configureExternalCAESTEnrollment) | **PUT** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/est |  |
-| [**createACMEAccount**](HorusPkiApi.md#createACMEAccount) | **POST** /api/v1/organizations/{organization}/projects/{project}/acme/accounts |  |
-| [**createCertificateDiscoveryTarget**](HorusPkiApi.md#createCertificateDiscoveryTarget) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-discovery/targets |  |
-| [**createIntermediateCertificateAuthority**](HorusPkiApi.md#createIntermediateCertificateAuthority) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/intermediates |  |
-| [**createOfflineIntermediateRequest**](HorusPkiApi.md#createOfflineIntermediateRequest) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/intermediate-requests |  |
-| [**createRootCertificateAuthority**](HorusPkiApi.md#createRootCertificateAuthority) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities |  |
-| [**deleteCertificateDiscoveryTarget**](HorusPkiApi.md#deleteCertificateDiscoveryTarget) | **DELETE** /api/v1/organizations/{organization}/projects/{project}/certificate-discovery/targets/{target} |  |
-| [**destroyCertificateAuthorityKey**](HorusPkiApi.md#destroyCertificateAuthorityKey) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/destroy |  |
-| [**getACMEHTTP01Challenge**](HorusPkiApi.md#getACMEHTTP01Challenge) | **GET** /.well-known/acme-challenge/{token} |  |
-| [**getCertificate**](HorusPkiApi.md#getCertificate) | **GET** /api/v1/organizations/{organization}/projects/{project}/certificates/{certificate} |  |
-| [**getCertificateRevocationList**](HorusPkiApi.md#getCertificateRevocationList) | **GET** /api/v1/public/certificate-authorities/{ca}/crl |  |
-| [**getPublicCACertificate**](HorusPkiApi.md#getPublicCACertificate) | **GET** /api/v1/public/certificate-authorities/{ca}/certificate |  |
-| [**importExternalCertificateAuthority**](HorusPkiApi.md#importExternalCertificateAuthority) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/external |  |
-| [**importOfflineIntermediateCertificate**](HorusPkiApi.md#importOfflineIntermediateCertificate) | **POST** /api/v1/organizations/{organization}/projects/{project}/ca-signing-requests/{request}/import |  |
-| [**issueACMECertificate**](HorusPkiApi.md#issueACMECertificate) | **POST** /api/v1/organizations/{organization}/projects/{project}/acme/accounts/{account}/dns-providers/{provider}/certificates |  |
-| [**issueACMECertificateHTTP01OrTLSALPN01**](HorusPkiApi.md#issueACMECertificateHTTP01OrTLSALPN01) | **POST** /api/v1/organizations/{organization}/projects/{project}/acme/accounts/{account}/certificates |  |
-| [**issueCertificate**](HorusPkiApi.md#issueCertificate) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/certificates |  |
-| [**listACMEAccounts**](HorusPkiApi.md#listACMEAccounts) | **GET** /api/v1/organizations/{organization}/projects/{project}/acme/accounts |  |
-| [**listCertificateAuthorities**](HorusPkiApi.md#listCertificateAuthorities) | **GET** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities |  |
-| [**listCertificateDiscoveryTargets**](HorusPkiApi.md#listCertificateDiscoveryTargets) | **GET** /api/v1/organizations/{organization}/projects/{project}/certificate-discovery/targets |  |
-| [**listCertificates**](HorusPkiApi.md#listCertificates) | **GET** /api/v1/organizations/{organization}/projects/{project}/certificates |  |
-| [**listDNSProviders**](HorusPkiApi.md#listDNSProviders) | **GET** /api/v1/organizations/{organization}/projects/{project}/dns-providers |  |
-| [**listPendingCARequests**](HorusPkiApi.md#listPendingCARequests) | **GET** /api/v1/organizations/{organization}/projects/{project}/ca-signing-requests |  |
-| [**recoverCompromisedCA**](HorusPkiApi.md#recoverCompromisedCA) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/compromise |  |
-| [**renewACMECertificate**](HorusPkiApi.md#renewACMECertificate) | **POST** /api/v1/organizations/{organization}/projects/{project}/acme/accounts/{account}/dns-providers/{provider}/certificates/{certificate}/renew |  |
-| [**renewACMECertificateHTTP01OrTLSALPN01**](HorusPkiApi.md#renewACMECertificateHTTP01OrTLSALPN01) | **POST** /api/v1/organizations/{organization}/projects/{project}/acme/accounts/{account}/certificates/{certificate}/renew |  |
-| [**renewCertificate**](HorusPkiApi.md#renewCertificate) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificates/{certificate}/renew |  |
-| [**revokeCertificate**](HorusPkiApi.md#revokeCertificate) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificates/{certificate}/revoke |  |
-| [**rolloverACMEAccountKey**](HorusPkiApi.md#rolloverACMEAccountKey) | **POST** /api/v1/organizations/{organization}/projects/{project}/acme/accounts/{account}/key-rollover |  |
-| [**rolloverIntermediateCA**](HorusPkiApi.md#rolloverIntermediateCA) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/rollover |  |
-| [**rolloverRootCA**](HorusPkiApi.md#rolloverRootCA) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/rollover-root |  |
-| [**setCertificateAuthorityStatus**](HorusPkiApi.md#setCertificateAuthorityStatus) | **PUT** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/status |  |
+| [**bulkIssueCertificates**](HorusPkiApi.md#bulkIssueCertificates) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/certificates/bulk | Bulk issue certificates |
+| [**bulkRenewCertificates**](HorusPkiApi.md#bulkRenewCertificates) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificates/bulk-renew | Bulk renew certificates |
+| [**checkCertificateOCSPStatus**](HorusPkiApi.md#checkCertificateOCSPStatus) | **POST** /api/v1/public/certificate-authorities/{ca}/ocsp | Check certificate OCSP status |
+| [**configureDNSProvider**](HorusPkiApi.md#configureDNSProvider) | **POST** /api/v1/organizations/{organization}/projects/{project}/dns-providers/{providerType} | Configure DNS provider |
+| [**configureExternalCAESTEnrollment**](HorusPkiApi.md#configureExternalCAESTEnrollment) | **PUT** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/est | Configure external caest enrollment |
+| [**createACMEAccount**](HorusPkiApi.md#createACMEAccount) | **POST** /api/v1/organizations/{organization}/projects/{project}/acme/accounts | Create ACME account |
+| [**createCertificateDiscoveryTarget**](HorusPkiApi.md#createCertificateDiscoveryTarget) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-discovery/targets | Create certificate discovery target |
+| [**createIntermediateCertificateAuthority**](HorusPkiApi.md#createIntermediateCertificateAuthority) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/intermediates | Create intermediate certificate authority |
+| [**createOfflineIntermediateRequest**](HorusPkiApi.md#createOfflineIntermediateRequest) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/intermediate-requests | Create offline intermediate request |
+| [**createRootCertificateAuthority**](HorusPkiApi.md#createRootCertificateAuthority) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities | Create root certificate authority |
+| [**deleteCertificateDiscoveryTarget**](HorusPkiApi.md#deleteCertificateDiscoveryTarget) | **DELETE** /api/v1/organizations/{organization}/projects/{project}/certificate-discovery/targets/{target} | Delete certificate discovery target |
+| [**destroyCertificateAuthorityKey**](HorusPkiApi.md#destroyCertificateAuthorityKey) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/destroy | Destroy certificate authority key |
+| [**getACMEHTTP01Challenge**](HorusPkiApi.md#getACMEHTTP01Challenge) | **GET** /.well-known/acme-challenge/{token} | Get acmehttp 01 challenge |
+| [**getCertificate**](HorusPkiApi.md#getCertificate) | **GET** /api/v1/organizations/{organization}/projects/{project}/certificates/{certificate} | Get certificate |
+| [**getCertificateRevocationList**](HorusPkiApi.md#getCertificateRevocationList) | **GET** /api/v1/public/certificate-authorities/{ca}/crl | Get certificate revocation list |
+| [**getPublicCACertificate**](HorusPkiApi.md#getPublicCACertificate) | **GET** /api/v1/public/certificate-authorities/{ca}/certificate | Get public CA certificate |
+| [**importExternalCertificateAuthority**](HorusPkiApi.md#importExternalCertificateAuthority) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/external | Import external certificate authority |
+| [**importOfflineIntermediateCertificate**](HorusPkiApi.md#importOfflineIntermediateCertificate) | **POST** /api/v1/organizations/{organization}/projects/{project}/ca-signing-requests/{request}/import | Import offline intermediate certificate |
+| [**issueACMECertificate**](HorusPkiApi.md#issueACMECertificate) | **POST** /api/v1/organizations/{organization}/projects/{project}/acme/accounts/{account}/dns-providers/{provider}/certificates | Issue ACME certificate |
+| [**issueACMECertificateHTTP01OrTLSALPN01**](HorusPkiApi.md#issueACMECertificateHTTP01OrTLSALPN01) | **POST** /api/v1/organizations/{organization}/projects/{project}/acme/accounts/{account}/certificates | Issue ACME certificate HTTP 01 or tlsalpn 01 |
+| [**issueCertificate**](HorusPkiApi.md#issueCertificate) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/certificates | Issue certificate |
+| [**listACMEAccounts**](HorusPkiApi.md#listACMEAccounts) | **GET** /api/v1/organizations/{organization}/projects/{project}/acme/accounts | List ACME accounts |
+| [**listCertificateAuthorities**](HorusPkiApi.md#listCertificateAuthorities) | **GET** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities | List certificate authorities |
+| [**listCertificateDiscoveryTargets**](HorusPkiApi.md#listCertificateDiscoveryTargets) | **GET** /api/v1/organizations/{organization}/projects/{project}/certificate-discovery/targets | List certificate discovery targets |
+| [**listCertificates**](HorusPkiApi.md#listCertificates) | **GET** /api/v1/organizations/{organization}/projects/{project}/certificates | List certificates |
+| [**listDNSProviders**](HorusPkiApi.md#listDNSProviders) | **GET** /api/v1/organizations/{organization}/projects/{project}/dns-providers | List DNS providers |
+| [**listPendingCARequests**](HorusPkiApi.md#listPendingCARequests) | **GET** /api/v1/organizations/{organization}/projects/{project}/ca-signing-requests | List pending CA requests |
+| [**recoverCompromisedCA**](HorusPkiApi.md#recoverCompromisedCA) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/compromise | Recover compromised CA |
+| [**renewACMECertificate**](HorusPkiApi.md#renewACMECertificate) | **POST** /api/v1/organizations/{organization}/projects/{project}/acme/accounts/{account}/dns-providers/{provider}/certificates/{certificate}/renew | Renew ACME certificate |
+| [**renewACMECertificateHTTP01OrTLSALPN01**](HorusPkiApi.md#renewACMECertificateHTTP01OrTLSALPN01) | **POST** /api/v1/organizations/{organization}/projects/{project}/acme/accounts/{account}/certificates/{certificate}/renew | Renew ACME certificate HTTP 01 or tlsalpn 01 |
+| [**renewCertificate**](HorusPkiApi.md#renewCertificate) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificates/{certificate}/renew | Renew certificate |
+| [**revokeCertificate**](HorusPkiApi.md#revokeCertificate) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificates/{certificate}/revoke | Revoke certificate |
+| [**rolloverACMEAccountKey**](HorusPkiApi.md#rolloverACMEAccountKey) | **POST** /api/v1/organizations/{organization}/projects/{project}/acme/accounts/{account}/key-rollover | Rollover ACME account key |
+| [**rolloverIntermediateCA**](HorusPkiApi.md#rolloverIntermediateCA) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/rollover | Rollover intermediate CA |
+| [**rolloverRootCA**](HorusPkiApi.md#rolloverRootCA) | **POST** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/rollover-root | Rollover root CA |
+| [**setCertificateAuthorityStatus**](HorusPkiApi.md#setCertificateAuthorityStatus) | **PUT** /api/v1/organizations/{organization}/projects/{project}/certificate-authorities/{ca}/status | Set certificate authority status |
 
 
 <a id="bulkIssueCertificates"></a>
 # **bulkIssueCertificates**
 > HORUSBulkCertificateResultSet bulkIssueCertificates(organization, project, ca, hoRUSBulkIssueInput, xCSRFToken)
 
-
+Bulk issue certificates
 
 Issues up to 20 CSRs independently and returns one result for each request. The operation is partially successful when some CSR or policy checks fail.
 
@@ -130,7 +130,7 @@ public class Example {
 # **bulkRenewCertificates**
 > HORUSBulkCertificateResultSet bulkRenewCertificates(organization, project, hoRUSBulkRenewInput, xCSRFToken)
 
-
+Bulk renew certificates
 
 Renews up to 20 certificates independently using replacement CSRs supplied by their key holders.
 
@@ -212,7 +212,7 @@ public class Example {
 # **checkCertificateOCSPStatus**
 > File checkCertificateOCSPStatus(ca, body)
 
-
+Check certificate OCSP status
 
 ### Example
 ```java
@@ -277,7 +277,7 @@ No authorization required
 # **configureDNSProvider**
 > HORUSDNSProvider configureDNSProvider(providerType, organization, project, hoRUSDNSProviderInput, xCSRFToken)
 
-
+Configure DNS provider
 
 ### Example
 ```java
@@ -359,7 +359,7 @@ public class Example {
 # **configureExternalCAESTEnrollment**
 > configureExternalCAESTEnrollment(organization, project, ca, hoRUSESTEnrollmentInput, xCSRFToken)
 
-
+Configure external caest enrollment
 
 ### Example
 ```java
@@ -441,7 +441,7 @@ null (empty response body)
 # **createACMEAccount**
 > HORUSACMEAccount createACMEAccount(organization, project, hoRUSACMEAccountInput, xCSRFToken)
 
-
+Create ACME account
 
 ### Example
 ```java
@@ -521,7 +521,7 @@ public class Example {
 # **createCertificateDiscoveryTarget**
 > HORUSCertificateDiscoveryTarget createCertificateDiscoveryTarget(organization, project, createCertificateDiscoveryTargetRequest, xCSRFToken)
 
-
+Create certificate discovery target
 
 Registers an exact host and port for scheduled TLS certificate inspection. The scanner performs a TLS handshake only and sends no application data.
 
@@ -604,7 +604,7 @@ public class Example {
 # **createIntermediateCertificateAuthority**
 > HORUSCertificateAuthority createIntermediateCertificateAuthority(organization, project, ca, hoRUSCAInput, xCSRFToken)
 
-
+Create intermediate certificate authority
 
 ### Example
 ```java
@@ -688,7 +688,7 @@ public class Example {
 # **createOfflineIntermediateRequest**
 > HORUSCASigningRequest createOfflineIntermediateRequest(organization, project, ca, hoRUSCAInput, xCSRFToken)
 
-
+Create offline intermediate request
 
 ### Example
 ```java
@@ -772,7 +772,7 @@ public class Example {
 # **createRootCertificateAuthority**
 > HORUSCertificateAuthority createRootCertificateAuthority(organization, project, hoRUSCAInput, xCSRFToken)
 
-
+Create root certificate authority
 
 ### Example
 ```java
@@ -853,7 +853,7 @@ public class Example {
 # **deleteCertificateDiscoveryTarget**
 > deleteCertificateDiscoveryTarget(organization, project, target, xCSRFToken)
 
-
+Delete certificate discovery target
 
 ### Example
 ```java
@@ -932,7 +932,7 @@ null (empty response body)
 # **destroyCertificateAuthorityKey**
 > destroyCertificateAuthorityKey(organization, project, ca, xCSRFToken)
 
-
+Destroy certificate authority key
 
 ### Example
 ```java
@@ -1012,7 +1012,7 @@ null (empty response body)
 # **getACMEHTTP01Challenge**
 > String getACMEHTTP01Challenge(token)
 
-
+Get acmehttp 01 challenge
 
 Public, short-lived HTTP-01 key authorization. DNS-01 and TLS-ALPN-01 do not use this endpoint.
 
@@ -1086,7 +1086,7 @@ public class Example {
 # **getCertificate**
 > HORUSCertificate getCertificate(organization, project, certificate)
 
-
+Get certificate
 
 ### Example
 ```java
@@ -1164,7 +1164,7 @@ public class Example {
 # **getCertificateRevocationList**
 > File getCertificateRevocationList(ca)
 
-
+Get certificate revocation list
 
 ### Example
 ```java
@@ -1226,7 +1226,7 @@ No authorization required
 # **getPublicCACertificate**
 > String getPublicCACertificate(ca)
 
-
+Get public CA certificate
 
 ### Example
 ```java
@@ -1287,7 +1287,7 @@ No authorization required
 # **importExternalCertificateAuthority**
 > HORUSCertificateAuthority importExternalCertificateAuthority(organization, project, hoRUSExternalCAInput, xCSRFToken)
 
-
+Import external certificate authority
 
 ### Example
 ```java
@@ -1367,7 +1367,7 @@ public class Example {
 # **importOfflineIntermediateCertificate**
 > HORUSCertificateAuthority importOfflineIntermediateCertificate(organization, project, request, importOfflineIntermediateCertificateRequest, xCSRFToken)
 
-
+Import offline intermediate certificate
 
 ### Example
 ```java
@@ -1451,7 +1451,7 @@ public class Example {
 # **issueACMECertificate**
 > HORUSCertificate issueACMECertificate(organization, project, account, provider, hoRUSIssueInput, xCSRFToken)
 
-
+Issue ACME certificate
 
 DNS-01 issuance uses a configured provider; the API token remains an ANUBIS secret.
 
@@ -1538,7 +1538,7 @@ public class Example {
 # **issueACMECertificateHTTP01OrTLSALPN01**
 > HORUSCertificate issueACMECertificateHTTP01OrTLSALPN01(organization, project, account, hoRUSIssueInput, xCSRFToken)
 
-
+Issue ACME certificate HTTP 01 or tlsalpn 01
 
 Issues using HTTP-01 or TLS-ALPN-01. HTTP-01 requires public routing of /.well-known/acme-challenge/ to HORUS. TLS-ALPN-01 requires HORUS_TLS_ALPN_ADDR to receive public TCP/443 challenge connections.
 
@@ -1623,7 +1623,7 @@ public class Example {
 # **issueCertificate**
 > HORUSCertificate issueCertificate(organization, project, ca, hoRUSIssueInput, xCSRFToken)
 
-
+Issue certificate
 
 Workload identities may call this operation with certificate.issue permission; CA private keys are never returned.
 
@@ -1709,7 +1709,7 @@ public class Example {
 # **listACMEAccounts**
 > ListACMEAccounts200Response listACMEAccounts(organization, project)
 
-
+List ACME accounts
 
 ### Example
 ```java
@@ -1784,7 +1784,7 @@ public class Example {
 # **listCertificateAuthorities**
 > ListCertificateAuthorities200Response listCertificateAuthorities(organization, project)
 
-
+List certificate authorities
 
 ### Example
 ```java
@@ -1859,7 +1859,7 @@ public class Example {
 # **listCertificateDiscoveryTargets**
 > ListCertificateDiscoveryTargets200Response listCertificateDiscoveryTargets(organization, project)
 
-
+List certificate discovery targets
 
 ### Example
 ```java
@@ -1934,7 +1934,7 @@ public class Example {
 # **listCertificates**
 > ListCertificates200Response listCertificates(organization, project)
 
-
+List certificates
 
 ### Example
 ```java
@@ -2009,7 +2009,7 @@ public class Example {
 # **listDNSProviders**
 > ListDNSProviders200Response listDNSProviders(organization, project)
 
-
+List DNS providers
 
 ### Example
 ```java
@@ -2084,7 +2084,7 @@ public class Example {
 # **listPendingCARequests**
 > ListPendingCARequests200Response listPendingCARequests(organization, project)
 
-
+List pending CA requests
 
 ### Example
 ```java
@@ -2159,7 +2159,7 @@ public class Example {
 # **recoverCompromisedCA**
 > recoverCompromisedCA(organization, project, ca, xCSRFToken)
 
-
+Recover compromised CA
 
 Revokes the CA and descendants, revokes their leaf certificates, destroys managed descendant signing keys, and republishes the parent CRL when available. A compromised root still requires out-of-band trust-store replacement.
 
@@ -2241,7 +2241,7 @@ null (empty response body)
 # **renewACMECertificate**
 > HORUSCertificate renewACMECertificate(organization, project, account, provider, certificate, hoRUSIssueInput, xCSRFToken)
 
-
+Renew ACME certificate
 
 ### Example
 ```java
@@ -2329,7 +2329,7 @@ public class Example {
 # **renewACMECertificateHTTP01OrTLSALPN01**
 > HORUSCertificate renewACMECertificateHTTP01OrTLSALPN01(organization, project, account, certificate, hoRUSIssueInput, xCSRFToken)
 
-
+Renew ACME certificate HTTP 01 or tlsalpn 01
 
 ### Example
 ```java
@@ -2415,7 +2415,7 @@ public class Example {
 # **renewCertificate**
 > HORUSCertificate renewCertificate(organization, project, certificate, hoRUSIssueInput, xCSRFToken)
 
-
+Renew certificate
 
 ### Example
 ```java
@@ -2499,7 +2499,7 @@ public class Example {
 # **revokeCertificate**
 > revokeCertificate(organization, project, certificate, revokeCertificateRequest, xCSRFToken)
 
-
+Revoke certificate
 
 ### Example
 ```java
@@ -2582,7 +2582,7 @@ null (empty response body)
 # **rolloverACMEAccountKey**
 > rolloverACMEAccountKey(organization, project, account, xCSRFToken)
 
-
+Rollover ACME account key
 
 Creates a replacement protected key, rolls the registered ACME account key, and retains a recoverable pending key reference across interruptions.
 
@@ -2664,7 +2664,7 @@ null (empty response body)
 # **rolloverIntermediateCA**
 > HORUSCertificateAuthority rolloverIntermediateCA(organization, project, ca, hoRUSCAInput, xCSRFToken)
 
-
+Rollover intermediate CA
 
 Creates a new intermediate under the same parent and disables issuance from the old intermediate. Previously issued leaf certificates retain their old chain.
 
@@ -2750,7 +2750,7 @@ public class Example {
 # **rolloverRootCA**
 > HORUSCertificateAuthority rolloverRootCA(organization, project, ca, hoRUSCAInput, xCSRFToken)
 
-
+Rollover root CA
 
 Creates an independent replacement root, links it to the previous root, and disables issuance throughout the old CA hierarchy. Existing certificate chains are unchanged; the operator distributes the replacement root to relying parties out of band. The new root is not cross-signed by the previous one.
 
@@ -2836,7 +2836,7 @@ public class Example {
 # **setCertificateAuthorityStatus**
 > setCertificateAuthorityStatus(organization, project, ca, setCertificateAuthorityStatusRequest, xCSRFToken)
 
-
+Set certificate authority status
 
 ### Example
 ```java

@@ -4,26 +4,26 @@ All URIs are relative to *https://localhost:8080*
 
 | Method | HTTP request | Description |
 |------------- | ------------- | -------------|
-| [**createSecret**](AnubisSecretsApi.md#createSecret) | **POST** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets |  |
-| [**deleteSecret**](AnubisSecretsApi.md#deleteSecret) | **DELETE** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret} |  |
-| [**deleteSecretRotationPolicy**](AnubisSecretsApi.md#deleteSecretRotationPolicy) | **DELETE** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/rotation-policy |  |
-| [**getSecretMetadata**](AnubisSecretsApi.md#getSecretMetadata) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret} |  |
-| [**getSecretRotationPolicy**](AnubisSecretsApi.md#getSecretRotationPolicy) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/rotation-policy |  |
-| [**listSecretRotationRequests**](AnubisSecretsApi.md#listSecretRotationRequests) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/rotation-requests |  |
-| [**listSecretVersions**](AnubisSecretsApi.md#listSecretVersions) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/versions |  |
-| [**listSecrets**](AnubisSecretsApi.md#listSecrets) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets |  |
-| [**readCurrentSecretValue**](AnubisSecretsApi.md#readCurrentSecretValue) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/value |  |
-| [**readSecretVersion**](AnubisSecretsApi.md#readSecretVersion) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/versions/{version} |  |
-| [**rollbackSecret**](AnubisSecretsApi.md#rollbackSecret) | **POST** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/rollback |  |
-| [**setSecretRotationPolicy**](AnubisSecretsApi.md#setSecretRotationPolicy) | **PUT** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/rotation-policy |  |
-| [**updateSecret**](AnubisSecretsApi.md#updateSecret) | **PUT** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret} |  |
+| [**createSecret**](AnubisSecretsApi.md#createSecret) | **POST** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets | Create secret |
+| [**deleteSecret**](AnubisSecretsApi.md#deleteSecret) | **DELETE** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret} | Delete secret |
+| [**deleteSecretRotationPolicy**](AnubisSecretsApi.md#deleteSecretRotationPolicy) | **DELETE** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/rotation-policy | Delete secret rotation policy |
+| [**getSecretMetadata**](AnubisSecretsApi.md#getSecretMetadata) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret} | Get secret metadata |
+| [**getSecretRotationPolicy**](AnubisSecretsApi.md#getSecretRotationPolicy) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/rotation-policy | Get secret rotation policy |
+| [**listSecretRotationRequests**](AnubisSecretsApi.md#listSecretRotationRequests) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/rotation-requests | List secret rotation requests |
+| [**listSecretVersions**](AnubisSecretsApi.md#listSecretVersions) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/versions | List secret versions |
+| [**listSecrets**](AnubisSecretsApi.md#listSecrets) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets | List secrets |
+| [**readCurrentSecretValue**](AnubisSecretsApi.md#readCurrentSecretValue) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/value | Read current secret value |
+| [**readSecretVersion**](AnubisSecretsApi.md#readSecretVersion) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/versions/{version} | Read secret version |
+| [**rollbackSecret**](AnubisSecretsApi.md#rollbackSecret) | **POST** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/rollback | Rollback secret |
+| [**setSecretRotationPolicy**](AnubisSecretsApi.md#setSecretRotationPolicy) | **PUT** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret}/rotation-policy | Set secret rotation policy |
+| [**updateSecret**](AnubisSecretsApi.md#updateSecret) | **PUT** /api/v1/organizations/{organization}/projects/{project}/environments/{environment}/secrets/{secret} | Update secret |
 
 
 <a id="createSecret"></a>
 # **createSecret**
 > Map&lt;String, Object&gt; createSecret(organization, project, environment, createSecretRequest, xCSRFToken)
 
-
+Create secret
 
 ### Example
 ```java
@@ -103,7 +103,7 @@ public class Example {
 # **deleteSecret**
 > deleteSecret(organization, project, environment, secret, xCSRFToken)
 
-
+Delete secret
 
 ### Example
 ```java
@@ -182,7 +182,7 @@ null (empty response body)
 # **deleteSecretRotationPolicy**
 > deleteSecretRotationPolicy(organization, project, environment, secret, xCSRFToken)
 
-
+Delete secret rotation policy
 
 ### Example
 ```java
@@ -261,7 +261,7 @@ null (empty response body)
 # **getSecretMetadata**
 > Map&lt;String, Object&gt; getSecretMetadata(organization, project, environment, secret)
 
-
+Get secret metadata
 
 ### Example
 ```java
@@ -339,7 +339,7 @@ public class Example {
 # **getSecretRotationPolicy**
 > SecretRotationPolicy getSecretRotationPolicy(organization, project, environment, secret)
 
-
+Get secret rotation policy
 
 ### Example
 ```java
@@ -417,7 +417,7 @@ public class Example {
 # **listSecretRotationRequests**
 > ListSecretRotationRequests200Response listSecretRotationRequests(organization, project, environment, secret)
 
-
+List secret rotation requests
 
 ### Example
 ```java
@@ -495,7 +495,7 @@ public class Example {
 # **listSecretVersions**
 > InlineObject listSecretVersions(organization, project, environment, secret, before, limit)
 
-
+List secret versions
 
 ### Example
 ```java
@@ -576,7 +576,7 @@ public class Example {
 # **listSecrets**
 > InlineObject listSecrets(organization, project, environment, cursor, limit)
 
-
+List secrets
 
 ### Example
 ```java
@@ -655,7 +655,7 @@ public class Example {
 # **readCurrentSecretValue**
 > SecretValue readCurrentSecretValue(organization, project, environment, secret)
 
-
+Read current secret value
 
 ### Example
 ```java
@@ -734,7 +734,7 @@ public class Example {
 # **readSecretVersion**
 > SecretValue readSecretVersion(organization, project, environment, secret, version)
 
-
+Read secret version
 
 ### Example
 ```java
@@ -815,7 +815,7 @@ public class Example {
 # **rollbackSecret**
 > Map&lt;String, Object&gt; rollbackSecret(organization, project, environment, secret, rollbackSecretRequest, xCSRFToken)
 
-
+Rollback secret
 
 ### Example
 ```java
@@ -898,7 +898,7 @@ public class Example {
 # **setSecretRotationPolicy**
 > SecretRotationPolicy setSecretRotationPolicy(organization, project, environment, secret, setSecretRotationPolicyRequest, xCSRFToken)
 
-
+Set secret rotation policy
 
 ### Example
 ```java
@@ -981,7 +981,7 @@ public class Example {
 # **updateSecret**
 > Map&lt;String, Object&gt; updateSecret(organization, project, environment, secret, createSecretRequest, xCSRFToken)
 
-
+Update secret
 
 ### Example
 ```java

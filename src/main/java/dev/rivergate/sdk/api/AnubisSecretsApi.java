@@ -177,7 +177,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Create secret
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -200,7 +200,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Create secret
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -224,7 +224,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Create secret (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -347,7 +347,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Delete secret
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -368,7 +368,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Delete secret
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -391,7 +391,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Delete secret (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -513,7 +513,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Delete secret rotation policy
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -534,7 +534,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Delete secret rotation policy
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -557,7 +557,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Delete secret rotation policy (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -673,7 +673,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Get secret metadata
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -695,7 +695,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Get secret metadata
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -718,7 +718,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Get secret metadata (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -834,7 +834,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Get secret rotation policy
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -856,7 +856,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Get secret rotation policy
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -879,7 +879,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Get secret rotation policy (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -995,7 +995,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * List secret rotation requests
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1017,7 +1017,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * List secret rotation requests
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1040,7 +1040,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * List secret rotation requests (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1165,7 +1165,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * List secret versions
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1188,7 +1188,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * List secret versions
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1212,7 +1212,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * List secret versions (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1331,7 +1331,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * List secrets
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1353,7 +1353,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * List secrets
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1376,7 +1376,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * List secrets (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1493,7 +1493,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Read current secret value
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1516,7 +1516,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Read current secret value
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1540,7 +1540,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Read current secret value (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1665,7 +1665,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Read secret version
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1689,7 +1689,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Read secret version
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1714,7 +1714,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Read secret version (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1846,7 +1846,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Rollback secret
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1871,7 +1871,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Rollback secret
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1897,7 +1897,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Rollback secret (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2030,7 +2030,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Set secret rotation policy
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2055,7 +2055,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Set secret rotation policy
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2081,7 +2081,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Set secret rotation policy (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2213,7 +2213,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Update secret
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2237,7 +2237,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     * 
+     * Update secret
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2262,7 +2262,7 @@ public class AnubisSecretsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Update secret (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)

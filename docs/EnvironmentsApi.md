@@ -4,18 +4,18 @@ All URIs are relative to *https://localhost:8080*
 
 | Method | HTTP request | Description |
 |------------- | ------------- | -------------|
-| [**createEnvironment**](EnvironmentsApi.md#createEnvironment) | **POST** /api/v1/organizations/{organization}/projects/{project}/environments |  |
-| [**deleteEnvironment**](EnvironmentsApi.md#deleteEnvironment) | **DELETE** /api/v1/organizations/{organization}/projects/{project}/environments/{environment} |  |
-| [**getEnvironment**](EnvironmentsApi.md#getEnvironment) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment} |  |
-| [**listEnvironments**](EnvironmentsApi.md#listEnvironments) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments |  |
-| [**updateEnvironment**](EnvironmentsApi.md#updateEnvironment) | **PUT** /api/v1/organizations/{organization}/projects/{project}/environments/{environment} |  |
+| [**createEnvironment**](EnvironmentsApi.md#createEnvironment) | **POST** /api/v1/organizations/{organization}/projects/{project}/environments | Create environment |
+| [**deleteEnvironment**](EnvironmentsApi.md#deleteEnvironment) | **DELETE** /api/v1/organizations/{organization}/projects/{project}/environments/{environment} | Delete environment |
+| [**getEnvironment**](EnvironmentsApi.md#getEnvironment) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments/{environment} | Get environment |
+| [**listEnvironments**](EnvironmentsApi.md#listEnvironments) | **GET** /api/v1/organizations/{organization}/projects/{project}/environments | List environments |
+| [**updateEnvironment**](EnvironmentsApi.md#updateEnvironment) | **PUT** /api/v1/organizations/{organization}/projects/{project}/environments/{environment} | Update environment |
 
 
 <a id="createEnvironment"></a>
 # **createEnvironment**
 > Map&lt;String, Object&gt; createEnvironment(organization, project, requestBody, xCSRFToken)
 
-
+Create environment
 
 ### Example
 ```java
@@ -93,7 +93,7 @@ public class Example {
 # **deleteEnvironment**
 > deleteEnvironment(organization, project, environment, xCSRFToken)
 
-
+Delete environment
 
 ### Example
 ```java
@@ -170,7 +170,7 @@ null (empty response body)
 # **getEnvironment**
 > Map&lt;String, Object&gt; getEnvironment(organization, project, environment)
 
-
+Get environment
 
 ### Example
 ```java
@@ -246,7 +246,7 @@ public class Example {
 # **listEnvironments**
 > InlineObject listEnvironments(organization, project)
 
-
+List environments
 
 ### Example
 ```java
@@ -319,7 +319,7 @@ public class Example {
 # **updateEnvironment**
 > Map&lt;String, Object&gt; updateEnvironment(organization, project, environment, requestBody, xCSRFToken)
 
-
+Update environment
 
 ### Example
 ```java

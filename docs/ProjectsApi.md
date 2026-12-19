@@ -4,23 +4,23 @@ All URIs are relative to *https://localhost:8080*
 
 | Method | HTTP request | Description |
 |------------- | ------------- | -------------|
-| [**createProject**](ProjectsApi.md#createProject) | **POST** /api/v1/organizations/{organization}/projects |  |
-| [**deleteProject**](ProjectsApi.md#deleteProject) | **DELETE** /api/v1/organizations/{organization}/projects/{project} |  |
+| [**createProject**](ProjectsApi.md#createProject) | **POST** /api/v1/organizations/{organization}/projects | Create project |
+| [**deleteProject**](ProjectsApi.md#deleteProject) | **DELETE** /api/v1/organizations/{organization}/projects/{project} | Delete project |
 | [**getDEKReencryption**](ProjectsApi.md#getDEKReencryption) | **GET** /api/v1/organizations/{organization}/projects/{project}/dek-reencryptions/{job} | Read DEK re-encryption progress |
-| [**getProject**](ProjectsApi.md#getProject) | **GET** /api/v1/organizations/{organization}/projects/{project} |  |
+| [**getProject**](ProjectsApi.md#getProject) | **GET** /api/v1/organizations/{organization}/projects/{project} | Get project |
 | [**getProjectKeyRotation**](ProjectsApi.md#getProjectKeyRotation) | **GET** /api/v1/organizations/{organization}/projects/{project}/key-rotations/{job} | Read project-key rotation status |
 | [**listDEKReencryptionItems**](ProjectsApi.md#listDEKReencryptionItems) | **GET** /api/v1/organizations/{organization}/projects/{project}/dek-reencryptions/{job}/items | List secret versions selected for re-encryption |
-| [**listProjects**](ProjectsApi.md#listProjects) | **GET** /api/v1/organizations/{organization}/projects |  |
+| [**listProjects**](ProjectsApi.md#listProjects) | **GET** /api/v1/organizations/{organization}/projects | List projects |
 | [**startDEKReencryption**](ProjectsApi.md#startDEKReencryption) | **POST** /api/v1/organizations/{organization}/projects/{project}/dek-reencryptions | Start fresh-DEK re-encryption for a project |
 | [**startProjectKeyRotation**](ProjectsApi.md#startProjectKeyRotation) | **POST** /api/v1/organizations/{organization}/projects/{project}/key-rotations | Start or resume the current project-key rewrap job |
-| [**updateProject**](ProjectsApi.md#updateProject) | **PUT** /api/v1/organizations/{organization}/projects/{project} |  |
+| [**updateProject**](ProjectsApi.md#updateProject) | **PUT** /api/v1/organizations/{organization}/projects/{project} | Update project |
 
 
 <a id="createProject"></a>
 # **createProject**
 > Map&lt;String, Object&gt; createProject(organization, requestBody, xCSRFToken)
 
-
+Create project
 
 ### Example
 ```java
@@ -96,7 +96,7 @@ public class Example {
 # **deleteProject**
 > deleteProject(organization, project, xCSRFToken)
 
-
+Delete project
 
 ### Example
 ```java
@@ -251,7 +251,7 @@ public class Example {
 # **getProject**
 > Map&lt;String, Object&gt; getProject(organization, project)
 
-
+Get project
 
 ### Example
 ```java
@@ -489,7 +489,7 @@ public class Example {
 # **listProjects**
 > InlineObject listProjects(organization)
 
-
+List projects
 
 ### Example
 ```java
@@ -721,7 +721,7 @@ public class Example {
 # **updateProject**
 > Map&lt;String, Object&gt; updateProject(organization, project, requestBody, xCSRFToken)
 
-
+Update project
 
 ### Example
 ```java

@@ -198,7 +198,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Bulk issue certificates
      * Issues up to 20 CSRs independently and returns one result for each request. The operation is partially successful when some CSR or policy checks fail.
      * @param organization  (required)
      * @param project  (required)
@@ -223,7 +223,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Bulk issue certificates
      * Issues up to 20 CSRs independently and returns one result for each request. The operation is partially successful when some CSR or policy checks fail.
      * @param organization  (required)
      * @param project  (required)
@@ -249,7 +249,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Bulk issue certificates (asynchronously)
      * Issues up to 20 CSRs independently and returns one result for each request. The operation is partially successful when some CSR or policy checks fail.
      * @param organization  (required)
      * @param project  (required)
@@ -369,7 +369,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Bulk renew certificates
      * Renews up to 20 certificates independently using replacement CSRs supplied by their key holders.
      * @param organization  (required)
      * @param project  (required)
@@ -393,7 +393,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Bulk renew certificates
      * Renews up to 20 certificates independently using replacement CSRs supplied by their key holders.
      * @param organization  (required)
      * @param project  (required)
@@ -418,7 +418,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Bulk renew certificates (asynchronously)
      * Renews up to 20 certificates independently using replacement CSRs supplied by their key holders.
      * @param organization  (required)
      * @param project  (required)
@@ -525,7 +525,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Check certificate OCSP status
      * 
      * @param ca  (required)
      * @param body  (required)
@@ -547,7 +547,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Check certificate OCSP status
      * 
      * @param ca  (required)
      * @param body  (required)
@@ -570,7 +570,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Check certificate OCSP status (asynchronously)
      * 
      * @param ca  (required)
      * @param body  (required)
@@ -694,7 +694,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Configure DNS provider
      * 
      * @param providerType  (required)
      * @param organization  (required)
@@ -719,7 +719,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Configure DNS provider
      * 
      * @param providerType  (required)
      * @param organization  (required)
@@ -745,7 +745,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Configure DNS provider (asynchronously)
      * 
      * @param providerType  (required)
      * @param organization  (required)
@@ -873,7 +873,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Configure external caest enrollment
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -897,7 +897,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Configure external caest enrollment
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -923,7 +923,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Configure external caest enrollment (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1043,7 +1043,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Create ACME account
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1067,7 +1067,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Create ACME account
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1092,7 +1092,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Create ACME account (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1212,7 +1212,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Create certificate discovery target
      * Registers an exact host and port for scheduled TLS certificate inspection. The scanner performs a TLS handshake only and sends no application data.
      * @param organization  (required)
      * @param project  (required)
@@ -1237,7 +1237,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Create certificate discovery target
      * Registers an exact host and port for scheduled TLS certificate inspection. The scanner performs a TLS handshake only and sends no application data.
      * @param organization  (required)
      * @param project  (required)
@@ -1263,7 +1263,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Create certificate discovery target (asynchronously)
      * Registers an exact host and port for scheduled TLS certificate inspection. The scanner performs a TLS handshake only and sends no application data.
      * @param organization  (required)
      * @param project  (required)
@@ -1392,7 +1392,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Create intermediate certificate authority
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1419,7 +1419,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Create intermediate certificate authority
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1447,7 +1447,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Create intermediate certificate authority (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1578,7 +1578,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Create offline intermediate request
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1605,7 +1605,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Create offline intermediate request
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1633,7 +1633,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Create offline intermediate request (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1756,7 +1756,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Create root certificate authority
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1781,7 +1781,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Create root certificate authority
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1807,7 +1807,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Create root certificate authority (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1927,7 +1927,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Delete certificate discovery target
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1949,7 +1949,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Delete certificate discovery target
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -1973,7 +1973,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Delete certificate discovery target (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2092,7 +2092,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Destroy certificate authority key
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2115,7 +2115,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Destroy certificate authority key
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2140,7 +2140,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Destroy certificate authority key (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2238,7 +2238,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Get acmehttp 01 challenge
      * Public, short-lived HTTP-01 key authorization. DNS-01 and TLS-ALPN-01 do not use this endpoint.
      * @param token  (required)
      * @return String
@@ -2257,7 +2257,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Get acmehttp 01 challenge
      * Public, short-lived HTTP-01 key authorization. DNS-01 and TLS-ALPN-01 do not use this endpoint.
      * @param token  (required)
      * @return ApiResponse&lt;String&gt;
@@ -2277,7 +2277,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Get acmehttp 01 challenge (asynchronously)
      * Public, short-lived HTTP-01 key authorization. DNS-01 and TLS-ALPN-01 do not use this endpoint.
      * @param token  (required)
      * @param _callback The callback to be executed when the API call finishes
@@ -2385,7 +2385,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Get certificate
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2408,7 +2408,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Get certificate
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2432,7 +2432,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Get certificate (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2530,7 +2530,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Get certificate revocation list
      * 
      * @param ca  (required)
      * @return File
@@ -2550,7 +2550,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Get certificate revocation list
      * 
      * @param ca  (required)
      * @return ApiResponse&lt;File&gt;
@@ -2571,7 +2571,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Get certificate revocation list (asynchronously)
      * 
      * @param ca  (required)
      * @param _callback The callback to be executed when the API call finishes
@@ -2665,7 +2665,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Get public CA certificate
      * 
      * @param ca  (required)
      * @return String
@@ -2684,7 +2684,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Get public CA certificate
      * 
      * @param ca  (required)
      * @return ApiResponse&lt;String&gt;
@@ -2704,7 +2704,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Get public CA certificate (asynchronously)
      * 
      * @param ca  (required)
      * @param _callback The callback to be executed when the API call finishes
@@ -2818,7 +2818,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Import external certificate authority
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2842,7 +2842,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Import external certificate authority
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2867,7 +2867,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Import external certificate authority (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -2995,7 +2995,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Import offline intermediate certificate
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -3022,7 +3022,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Import offline intermediate certificate
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -3050,7 +3050,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Import offline intermediate certificate (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -3187,7 +3187,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Issue ACME certificate
      * DNS-01 issuance uses a configured provider; the API token remains an ANUBIS secret.
      * @param organization  (required)
      * @param project  (required)
@@ -3214,7 +3214,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Issue ACME certificate
      * DNS-01 issuance uses a configured provider; the API token remains an ANUBIS secret.
      * @param organization  (required)
      * @param project  (required)
@@ -3242,7 +3242,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Issue ACME certificate (asynchronously)
      * DNS-01 issuance uses a configured provider; the API token remains an ANUBIS secret.
      * @param organization  (required)
      * @param project  (required)
@@ -3372,7 +3372,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Issue ACME certificate HTTP 01 or tlsalpn 01
      * Issues using HTTP-01 or TLS-ALPN-01. HTTP-01 requires public routing of /.well-known/acme-challenge/ to HORUS. TLS-ALPN-01 requires HORUS_TLS_ALPN_ADDR to receive public TCP/443 challenge connections.
      * @param organization  (required)
      * @param project  (required)
@@ -3398,7 +3398,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Issue ACME certificate HTTP 01 or tlsalpn 01
      * Issues using HTTP-01 or TLS-ALPN-01. HTTP-01 requires public routing of /.well-known/acme-challenge/ to HORUS. TLS-ALPN-01 requires HORUS_TLS_ALPN_ADDR to receive public TCP/443 challenge connections.
      * @param organization  (required)
      * @param project  (required)
@@ -3425,7 +3425,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Issue ACME certificate HTTP 01 or tlsalpn 01 (asynchronously)
      * Issues using HTTP-01 or TLS-ALPN-01. HTTP-01 requires public routing of /.well-known/acme-challenge/ to HORUS. TLS-ALPN-01 requires HORUS_TLS_ALPN_ADDR to receive public TCP/443 challenge connections.
      * @param organization  (required)
      * @param project  (required)
@@ -3555,7 +3555,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Issue certificate
      * Workload identities may call this operation with certificate.issue permission; CA private keys are never returned.
      * @param organization  (required)
      * @param project  (required)
@@ -3582,7 +3582,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Issue certificate
      * Workload identities may call this operation with certificate.issue permission; CA private keys are never returned.
      * @param organization  (required)
      * @param project  (required)
@@ -3610,7 +3610,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Issue certificate (asynchronously)
      * Workload identities may call this operation with certificate.issue permission; CA private keys are never returned.
      * @param organization  (required)
      * @param project  (required)
@@ -3718,7 +3718,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * List ACME accounts
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -3739,7 +3739,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * List ACME accounts
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -3761,7 +3761,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * List ACME accounts (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -3863,7 +3863,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * List certificate authorities
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -3884,7 +3884,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * List certificate authorities
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -3906,7 +3906,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * List certificate authorities (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4008,7 +4008,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * List certificate discovery targets
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4029,7 +4029,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * List certificate discovery targets
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4051,7 +4051,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * List certificate discovery targets (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4153,7 +4153,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * List certificates
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4174,7 +4174,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * List certificates
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4196,7 +4196,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * List certificates (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4298,7 +4298,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * List DNS providers
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4319,7 +4319,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * List DNS providers
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4341,7 +4341,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * List DNS providers (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4443,7 +4443,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * List pending CA requests
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4464,7 +4464,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * List pending CA requests
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4486,7 +4486,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * List pending CA requests (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4603,7 +4603,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Recover compromised CA
      * Revokes the CA and descendants, revokes their leaf certificates, destroys managed descendant signing keys, and republishes the parent CRL when available. A compromised root still requires out-of-band trust-store replacement.
      * @param organization  (required)
      * @param project  (required)
@@ -4626,7 +4626,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Recover compromised CA
      * Revokes the CA and descendants, revokes their leaf certificates, destroys managed descendant signing keys, and republishes the parent CRL when available. A compromised root still requires out-of-band trust-store replacement.
      * @param organization  (required)
      * @param project  (required)
@@ -4651,7 +4651,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Recover compromised CA (asynchronously)
      * Revokes the CA and descendants, revokes their leaf certificates, destroys managed descendant signing keys, and republishes the parent CRL when available. A compromised root still requires out-of-band trust-store replacement.
      * @param organization  (required)
      * @param project  (required)
@@ -4793,7 +4793,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Renew ACME certificate
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4822,7 +4822,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Renew ACME certificate
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4852,7 +4852,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Renew ACME certificate (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -4992,7 +4992,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Renew ACME certificate HTTP 01 or tlsalpn 01
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -5020,7 +5020,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Renew ACME certificate HTTP 01 or tlsalpn 01
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -5049,7 +5049,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Renew ACME certificate HTTP 01 or tlsalpn 01 (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -5181,7 +5181,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Renew certificate
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -5208,7 +5208,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Renew certificate
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -5236,7 +5236,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Renew certificate (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -5367,7 +5367,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Revoke certificate
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -5392,7 +5392,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Revoke certificate
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -5419,7 +5419,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Revoke certificate (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -5541,7 +5541,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Rollover ACME account key
      * Creates a replacement protected key, rolls the registered ACME account key, and retains a recoverable pending key reference across interruptions.
      * @param organization  (required)
      * @param project  (required)
@@ -5564,7 +5564,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Rollover ACME account key
      * Creates a replacement protected key, rolls the registered ACME account key, and retains a recoverable pending key reference across interruptions.
      * @param organization  (required)
      * @param project  (required)
@@ -5589,7 +5589,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Rollover ACME account key (asynchronously)
      * Creates a replacement protected key, rolls the registered ACME account key, and retains a recoverable pending key reference across interruptions.
      * @param organization  (required)
      * @param project  (required)
@@ -5717,7 +5717,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Rollover intermediate CA
      * Creates a new intermediate under the same parent and disables issuance from the old intermediate. Previously issued leaf certificates retain their old chain.
      * @param organization  (required)
      * @param project  (required)
@@ -5744,7 +5744,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Rollover intermediate CA
      * Creates a new intermediate under the same parent and disables issuance from the old intermediate. Previously issued leaf certificates retain their old chain.
      * @param organization  (required)
      * @param project  (required)
@@ -5772,7 +5772,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Rollover intermediate CA (asynchronously)
      * Creates a new intermediate under the same parent and disables issuance from the old intermediate. Previously issued leaf certificates retain their old chain.
      * @param organization  (required)
      * @param project  (required)
@@ -5903,7 +5903,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Rollover root CA
      * Creates an independent replacement root, links it to the previous root, and disables issuance throughout the old CA hierarchy. Existing certificate chains are unchanged; the operator distributes the replacement root to relying parties out of band. The new root is not cross-signed by the previous one.
      * @param organization  (required)
      * @param project  (required)
@@ -5930,7 +5930,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Rollover root CA
      * Creates an independent replacement root, links it to the previous root, and disables issuance throughout the old CA hierarchy. Existing certificate chains are unchanged; the operator distributes the replacement root to relying parties out of band. The new root is not cross-signed by the previous one.
      * @param organization  (required)
      * @param project  (required)
@@ -5958,7 +5958,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Rollover root CA (asynchronously)
      * Creates an independent replacement root, links it to the previous root, and disables issuance throughout the old CA hierarchy. Existing certificate chains are unchanged; the operator distributes the replacement root to relying parties out of band. The new root is not cross-signed by the previous one.
      * @param organization  (required)
      * @param project  (required)
@@ -6089,7 +6089,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Set certificate authority status
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -6114,7 +6114,7 @@ public class HorusPkiApi {
     }
 
     /**
-     * 
+     * Set certificate authority status
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -6141,7 +6141,7 @@ public class HorusPkiApi {
     }
 
     /**
-     *  (asynchronously)
+     * Set certificate authority status (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)

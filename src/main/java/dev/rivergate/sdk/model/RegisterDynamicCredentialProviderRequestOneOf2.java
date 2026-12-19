@@ -203,7 +203,7 @@ public class RegisterDynamicCredentialProviderRequestOneOf2 {
   }
 
   /**
-   * MongoDB administrative connection URI for a deployment supporting createUser
+   * MongoDB administrative connection URI for a deployment supporting createUser, updateUser and dropUser. Must use verified TLS and match DYNAMIC_CREDENTIAL_ALLOWED_TARGETS. Encrypted at rest and never returned.
    * @return uri
    */
   @jakarta.annotation.Nonnull

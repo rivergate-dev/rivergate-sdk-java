@@ -259,7 +259,7 @@ public class Example {
 
 <a id="listDynamicCredentialProviders"></a>
 # **listDynamicCredentialProviders**
-> InlineObject listDynamicCredentialProviders(organization, project)
+> DynamicCredentialProviderList listDynamicCredentialProviders(organization, project)
 
 List dynamic credential providers
 
@@ -294,7 +294,7 @@ public class Example {
     String organization = "organization_example"; // String | 
     String project = "project_example"; // String | 
     try {
-      InlineObject result = apiInstance.listDynamicCredentialProviders(organization, project);
+      DynamicCredentialProviderList result = apiInstance.listDynamicCredentialProviders(organization, project);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling AnubisDynamicCredentialsApi#listDynamicCredentialProviders");
@@ -316,7 +316,7 @@ public class Example {
 
 ### Return type
 
-[**InlineObject**](InlineObject.md)
+[**DynamicCredentialProviderList**](DynamicCredentialProviderList.md)
 
 ### Authorization
 
@@ -330,7 +330,7 @@ public class Example {
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-| **200** | Collection result |  -  |
+| **200** | Dynamic credential provider metadata; target credentials are never returned. |  -  |
 | **403** | Authentication succeeded but the operation is not authorized |  -  |
 | **503** | Dependency unavailable or durable operation could not commit |  -  |
 

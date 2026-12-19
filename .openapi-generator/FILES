@@ -28,6 +28,7 @@ docs/DefaultApi.md
 docs/DynamicCredentialLease.md
 docs/DynamicCredentialLeaseItems.md
 docs/DynamicCredentialProvider.md
+docs/DynamicCredentialProviderList.md
 docs/EnvironmentsApi.md
 docs/Error.md
 docs/ErrorError.md
@@ -187,6 +188,7 @@ src/main/java/dev/rivergate/sdk/model/DecryptWithKMSKeyRequest.java
 src/main/java/dev/rivergate/sdk/model/DynamicCredentialLease.java
 src/main/java/dev/rivergate/sdk/model/DynamicCredentialLeaseItems.java
 src/main/java/dev/rivergate/sdk/model/DynamicCredentialProvider.java
+src/main/java/dev/rivergate/sdk/model/DynamicCredentialProviderList.java
 src/main/java/dev/rivergate/sdk/model/Error.java
 src/main/java/dev/rivergate/sdk/model/ErrorError.java
 src/main/java/dev/rivergate/sdk/model/ExchangeWorkloadTokenRequest.java

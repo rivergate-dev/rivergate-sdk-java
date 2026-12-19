@@ -124,6 +124,7 @@ public class JSON {
         gsonBuilder.registerTypeAdapterFactory(new dev.rivergate.sdk.model.DynamicCredentialLease.CustomTypeAdapterFactory());
         gsonBuilder.registerTypeAdapterFactory(new dev.rivergate.sdk.model.DynamicCredentialLeaseItems.CustomTypeAdapterFactory());
         gsonBuilder.registerTypeAdapterFactory(new dev.rivergate.sdk.model.DynamicCredentialProvider.CustomTypeAdapterFactory());
+        gsonBuilder.registerTypeAdapterFactory(new dev.rivergate.sdk.model.DynamicCredentialProviderList.CustomTypeAdapterFactory());
         gsonBuilder.registerTypeAdapterFactory(new dev.rivergate.sdk.model.Error.CustomTypeAdapterFactory());
         gsonBuilder.registerTypeAdapterFactory(new dev.rivergate.sdk.model.ErrorError.CustomTypeAdapterFactory());
         gsonBuilder.registerTypeAdapterFactory(new dev.rivergate.sdk.model.ExchangeWorkloadTokenRequest.CustomTypeAdapterFactory());

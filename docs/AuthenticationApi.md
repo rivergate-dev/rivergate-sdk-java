@@ -4,27 +4,27 @@ All URIs are relative to *https://localhost:8080*
 
 | Method | HTTP request | Description |
 |------------- | ------------- | -------------|
-| [**changeLocalAdministratorPassword**](AuthenticationApi.md#changeLocalAdministratorPassword) | **POST** /auth/local/password |  |
+| [**changeLocalAdministratorPassword**](AuthenticationApi.md#changeLocalAdministratorPassword) | **POST** /auth/local/password | Change local administrator password |
 | [**completeOIDCLogin**](AuthenticationApi.md#completeOIDCLogin) | **GET** /auth/oidc/callback | OIDC provider callback |
-| [**configureOIDCProvider**](AuthenticationApi.md#configureOIDCProvider) | **PUT** /auth/oidc/provider |  |
+| [**configureOIDCProvider**](AuthenticationApi.md#configureOIDCProvider) | **PUT** /auth/oidc/provider | Configure OIDC provider |
 | [**configureWorkloadTrust**](AuthenticationApi.md#configureWorkloadTrust) | **PUT** /auth/workload/clusters/{cluster} | Configure explicit issuer and JWKS trust for a workload trust ID |
 | [**createAPIToken**](AuthenticationApi.md#createAPIToken) | **POST** /auth/tokens | Create a personal API token; its value is returned once |
 | [**disableWorkloadIdentityMapping**](AuthenticationApi.md#disableWorkloadIdentityMapping) | **DELETE** /auth/workload/clusters/{cluster}/mappings/{mapping} | Disable a workload mapping and revoke its active Rivergate tokens |
 | [**disableWorkloadTrust**](AuthenticationApi.md#disableWorkloadTrust) | **DELETE** /auth/workload/clusters/{cluster} | Disable a workload trust ID and reject its token exchanges |
 | [**exchangeWorkloadToken**](AuthenticationApi.md#exchangeWorkloadToken) | **POST** /auth/workload/token-exchange | Exchange a trusted workload OIDC JWT for a five-minute Rivergate token |
 | [**getBrowserSession**](AuthenticationApi.md#getBrowserSession) | **GET** /auth/session | Get the current browser identity |
-| [**getOIDCProviderConfiguration**](AuthenticationApi.md#getOIDCProviderConfiguration) | **GET** /auth/oidc/provider |  |
+| [**getOIDCProviderConfiguration**](AuthenticationApi.md#getOIDCProviderConfiguration) | **GET** /auth/oidc/provider | Get OIDC provider configuration |
 | [**getOIDCSignInStatus**](AuthenticationApi.md#getOIDCSignInStatus) | **GET** /auth/oidc/status | Check whether browser OIDC sign-in is configured |
-| [**grantOIDCSystemAdministrator**](AuthenticationApi.md#grantOIDCSystemAdministrator) | **POST** /auth/identities/{principal}/system-admin |  |
+| [**grantOIDCSystemAdministrator**](AuthenticationApi.md#grantOIDCSystemAdministrator) | **POST** /auth/identities/{principal}/system-admin | Grant OIDC system administrator |
 | [**listAPITokens**](AuthenticationApi.md#listAPITokens) | **GET** /auth/tokens | List the current user&#39;s token metadata |
-| [**listRivergateIdentities**](AuthenticationApi.md#listRivergateIdentities) | **GET** /auth/identities |  |
+| [**listRivergateIdentities**](AuthenticationApi.md#listRivergateIdentities) | **GET** /auth/identities | List rivergate identities |
 | [**listWorkloadMappings**](AuthenticationApi.md#listWorkloadMappings) | **GET** /auth/workload/clusters/{cluster}/mappings | List exact workload identity mappings |
 | [**listWorkloadTrust**](AuthenticationApi.md#listWorkloadTrust) | **GET** /auth/workload/clusters | List configured workload issuer trust |
 | [**loginLocalAdministrator**](AuthenticationApi.md#loginLocalAdministrator) | **POST** /auth/local/login | Sign in with the local bootstrap or explicitly activated recovery account |
-| [**logoutBrowserSession**](AuthenticationApi.md#logoutBrowserSession) | **POST** /auth/logout |  |
+| [**logoutBrowserSession**](AuthenticationApi.md#logoutBrowserSession) | **POST** /auth/logout | Logout browser session |
 | [**mapWorkloadIdentity**](AuthenticationApi.md#mapWorkloadIdentity) | **POST** /auth/workload/clusters/{cluster}/mappings | Map an exact OIDC subject or Kubernetes ServiceAccount UID to a machine principal |
-| [**revokeAPIToken**](AuthenticationApi.md#revokeAPIToken) | **DELETE** /auth/tokens/{token} |  |
-| [**setOIDCIdentityStatus**](AuthenticationApi.md#setOIDCIdentityStatus) | **PUT** /auth/identities/{principal}/status |  |
+| [**revokeAPIToken**](AuthenticationApi.md#revokeAPIToken) | **DELETE** /auth/tokens/{token} | Revoke API token |
+| [**setOIDCIdentityStatus**](AuthenticationApi.md#setOIDCIdentityStatus) | **PUT** /auth/identities/{principal}/status | Set OIDC identity status |
 | [**startOIDCLogin**](AuthenticationApi.md#startOIDCLogin) | **GET** /auth/oidc/login | Start browser OIDC sign-in |
 
 
@@ -32,7 +32,7 @@ All URIs are relative to *https://localhost:8080*
 # **changeLocalAdministratorPassword**
 > changeLocalAdministratorPassword(changeLocalAdministratorPasswordRequest, xCSRFToken)
 
-
+Change local administrator password
 
 ### Example
 ```java
@@ -158,7 +158,7 @@ No authorization required
 # **configureOIDCProvider**
 > configureOIDCProvider(configureOIDCProviderRequest, xCSRFToken)
 
-
+Configure OIDC provider
 
 ### Example
 ```java
@@ -642,7 +642,7 @@ This endpoint does not need any parameter.
 # **getOIDCProviderConfiguration**
 > getOIDCProviderConfiguration()
 
-
+Get OIDC provider configuration
 
 ### Example
 ```java
@@ -762,7 +762,7 @@ No authorization required
 # **grantOIDCSystemAdministrator**
 > grantOIDCSystemAdministrator(principal, xCSRFToken)
 
-
+Grant OIDC system administrator
 
 ### Example
 ```java
@@ -896,7 +896,7 @@ This endpoint does not need any parameter.
 # **listRivergateIdentities**
 > listRivergateIdentities()
 
-
+List rivergate identities
 
 ### Example
 ```java
@@ -1153,7 +1153,7 @@ No authorization required
 # **logoutBrowserSession**
 > logoutBrowserSession(xCSRFToken)
 
-
+Logout browser session
 
 ### Example
 ```java
@@ -1292,7 +1292,7 @@ null (empty response body)
 # **revokeAPIToken**
 > revokeAPIToken(token, xCSRFToken)
 
-
+Revoke API token
 
 ### Example
 ```java
@@ -1361,7 +1361,7 @@ null (empty response body)
 # **setOIDCIdentityStatus**
 > setOIDCIdentityStatus(principal, setOIDCIdentityStatusRequest, xCSRFToken)
 
-
+Set OIDC identity status
 
 ### Example
 ```java

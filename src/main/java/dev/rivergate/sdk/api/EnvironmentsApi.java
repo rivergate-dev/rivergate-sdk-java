@@ -164,7 +164,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     * 
+     * Create environment
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -186,7 +186,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     * 
+     * Create environment
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -209,7 +209,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Create environment (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -324,7 +324,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     * 
+     * Delete environment
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -344,7 +344,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     * 
+     * Delete environment
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -366,7 +366,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Delete environment (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -474,7 +474,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     * 
+     * Get environment
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -495,7 +495,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     * 
+     * Get environment
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -517,7 +517,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Get environment (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -617,7 +617,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     * 
+     * List environments
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -636,7 +636,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     * 
+     * List environments
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -656,7 +656,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     *  (asynchronously)
+     * List environments (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -775,7 +775,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     * 
+     * Update environment
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -798,7 +798,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     * 
+     * Update environment
      * 
      * @param organization  (required)
      * @param project  (required)
@@ -822,7 +822,7 @@ public class EnvironmentsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Update environment (asynchronously)
      * 
      * @param organization  (required)
      * @param project  (required)

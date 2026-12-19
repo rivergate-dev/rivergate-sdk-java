@@ -157,7 +157,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Create organization
      * 
      * @param createOrganizationRequest  (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -177,7 +177,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Create organization
      * 
      * @param createOrganizationRequest  (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -198,7 +198,7 @@ public class OrganizationsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Create organization (asynchronously)
      * 
      * @param createOrganizationRequest  (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -291,7 +291,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Get organization
      * 
      * @param organization  (required)
      * @return Map&lt;String, Object&gt;
@@ -310,7 +310,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Get organization
      * 
      * @param organization  (required)
      * @return ApiResponse&lt;Map&lt;String, Object&gt;&gt;
@@ -330,7 +330,7 @@ public class OrganizationsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Get organization (asynchronously)
      * 
      * @param organization  (required)
      * @param _callback The callback to be executed when the API call finishes
@@ -584,7 +584,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Grant member
      * The machine role is membership-only and grants no actions. Machine identities must use this role and receive separate narrow scoped policies. Human identities cannot use the machine role.
      * @param organization  (required)
      * @param grantMemberRequest  (required)
@@ -603,7 +603,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Grant member
      * The machine role is membership-only and grants no actions. Machine identities must use this role and receive separate narrow scoped policies. Human identities cannot use the machine role.
      * @param organization  (required)
      * @param grantMemberRequest  (required)
@@ -624,7 +624,7 @@ public class OrganizationsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Grant member (asynchronously)
      * The machine role is membership-only and grants no actions. Machine identities must use this role and receive separate narrow scoped policies. Human identities cannot use the machine role.
      * @param organization  (required)
      * @param grantMemberRequest  (required)
@@ -730,7 +730,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Grant policy binding
      * 
      * @param organization  (required)
      * @param grantPolicyBindingRequest  (required)
@@ -751,7 +751,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Grant policy binding
      * 
      * @param organization  (required)
      * @param grantPolicyBindingRequest  (required)
@@ -773,7 +773,7 @@ public class OrganizationsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Grant policy binding (asynchronously)
      * 
      * @param organization  (required)
      * @param grantPolicyBindingRequest  (required)
@@ -866,7 +866,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * List members
      * 
      * @param organization  (required)
      * @return InlineObject
@@ -884,7 +884,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * List members
      * 
      * @param organization  (required)
      * @return ApiResponse&lt;InlineObject&gt;
@@ -903,7 +903,7 @@ public class OrganizationsApi {
     }
 
     /**
-     *  (asynchronously)
+     * List members (asynchronously)
      * 
      * @param organization  (required)
      * @param _callback The callback to be executed when the API call finishes
@@ -1277,7 +1277,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * List organizations
      * 
      * @return InlineObject
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
@@ -1295,7 +1295,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * List organizations
      * 
      * @return ApiResponse&lt;InlineObject&gt;
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
@@ -1314,7 +1314,7 @@ public class OrganizationsApi {
     }
 
     /**
-     *  (asynchronously)
+     * List organizations (asynchronously)
      * 
      * @param _callback The callback to be executed when the API call finishes
      * @return The request call
@@ -1414,7 +1414,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * List policy bindings
      * 
      * @param organization  (required)
      * @param scopeType  (optional)
@@ -1434,7 +1434,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * List policy bindings
      * 
      * @param organization  (required)
      * @param scopeType  (optional)
@@ -1455,7 +1455,7 @@ public class OrganizationsApi {
     }
 
     /**
-     *  (asynchronously)
+     * List policy bindings (asynchronously)
      * 
      * @param organization  (required)
      * @param scopeType  (optional)
@@ -1561,7 +1561,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Revoke member
      * 
      * @param organization  (required)
      * @param principal  (required)
@@ -1580,7 +1580,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Revoke member
      * 
      * @param organization  (required)
      * @param principal  (required)
@@ -1601,7 +1601,7 @@ public class OrganizationsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Revoke member (asynchronously)
      * 
      * @param organization  (required)
      * @param principal  (required)
@@ -1707,7 +1707,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Revoke policy binding
      * 
      * @param organization  (required)
      * @param binding  (required)
@@ -1726,7 +1726,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Revoke policy binding
      * 
      * @param organization  (required)
      * @param binding  (required)
@@ -1747,7 +1747,7 @@ public class OrganizationsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Revoke policy binding (asynchronously)
      * 
      * @param organization  (required)
      * @param binding  (required)
@@ -1997,7 +1997,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Update organization
      * 
      * @param organization  (required)
      * @param updateOrganizationRequest  (required)
@@ -2018,7 +2018,7 @@ public class OrganizationsApi {
     }
 
     /**
-     * 
+     * Update organization
      * 
      * @param organization  (required)
      * @param updateOrganizationRequest  (required)
@@ -2040,7 +2040,7 @@ public class OrganizationsApi {
     }
 
     /**
-     *  (asynchronously)
+     * Update organization (asynchronously)
      * 
      * @param organization  (required)
      * @param updateOrganizationRequest  (required)

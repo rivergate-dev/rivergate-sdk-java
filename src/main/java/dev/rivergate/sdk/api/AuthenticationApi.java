@@ -163,7 +163,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Change local administrator password
      * 
      * @param changeLocalAdministratorPasswordRequest  (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -182,7 +182,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Change local administrator password
      * 
      * @param changeLocalAdministratorPasswordRequest  (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -203,7 +203,7 @@ public class AuthenticationApi {
     }
 
     /**
-     *  (asynchronously)
+     * Change local administrator password (asynchronously)
      * 
      * @param changeLocalAdministratorPasswordRequest  (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -421,7 +421,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Configure OIDC provider
      * 
      * @param configureOIDCProviderRequest  (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -441,7 +441,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Configure OIDC provider
      * 
      * @param configureOIDCProviderRequest  (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -463,7 +463,7 @@ public class AuthenticationApi {
     }
 
     /**
-     *  (asynchronously)
+     * Configure OIDC provider (asynchronously)
      * 
      * @param configureOIDCProviderRequest  (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -1382,7 +1382,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Get OIDC provider configuration
      * 
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
      * @http.response.details
@@ -1398,7 +1398,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Get OIDC provider configuration
      * 
      * @return ApiResponse&lt;Void&gt;
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
@@ -1416,7 +1416,7 @@ public class AuthenticationApi {
     }
 
     /**
-     *  (asynchronously)
+     * Get OIDC provider configuration (asynchronously)
      * 
      * @param _callback The callback to be executed when the API call finishes
      * @return The request call
@@ -1634,7 +1634,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Grant OIDC system administrator
      * 
      * @param principal  (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -1653,7 +1653,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Grant OIDC system administrator
      * 
      * @param principal  (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -1674,7 +1674,7 @@ public class AuthenticationApi {
     }
 
     /**
-     *  (asynchronously)
+     * Grant OIDC system administrator (asynchronously)
      * 
      * @param principal  (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -1881,7 +1881,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * List rivergate identities
      * 
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
      * @http.response.details
@@ -1897,7 +1897,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * List rivergate identities
      * 
      * @return ApiResponse&lt;Void&gt;
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
@@ -1915,7 +1915,7 @@ public class AuthenticationApi {
     }
 
     /**
-     *  (asynchronously)
+     * List rivergate identities (asynchronously)
      * 
      * @param _callback The callback to be executed when the API call finishes
      * @return The request call
@@ -2383,7 +2383,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Logout browser session
      * 
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
@@ -2400,7 +2400,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Logout browser session
      * 
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
      * @return ApiResponse&lt;Void&gt;
@@ -2419,7 +2419,7 @@ public class AuthenticationApi {
     }
 
     /**
-     *  (asynchronously)
+     * Logout browser session (asynchronously)
      * 
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
      * @param _callback The callback to be executed when the API call finishes
@@ -2666,7 +2666,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Revoke API token
      * 
      * @param token Token identifier, not the token value (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -2684,7 +2684,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Revoke API token
      * 
      * @param token Token identifier, not the token value (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -2704,7 +2704,7 @@ public class AuthenticationApi {
     }
 
     /**
-     *  (asynchronously)
+     * Revoke API token (asynchronously)
      * 
      * @param token Token identifier, not the token value (required)
      * @param xCSRFToken Required for cookie-authenticated mutations; not used with bearer tokens. (optional)
@@ -2810,7 +2810,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Set OIDC identity status
      * 
      * @param principal  (required)
      * @param setOIDCIdentityStatusRequest  (required)
@@ -2830,7 +2830,7 @@ public class AuthenticationApi {
     }
 
     /**
-     * 
+     * Set OIDC identity status
      * 
      * @param principal  (required)
      * @param setOIDCIdentityStatusRequest  (required)
@@ -2852,7 +2852,7 @@ public class AuthenticationApi {
     }
 
     /**
-     *  (asynchronously)
+     * Set OIDC identity status (asynchronously)
      * 
      * @param principal  (required)
      * @param setOIDCIdentityStatusRequest  (required)

@@ -142,7 +142,7 @@ public class HORUSDNSProviderInput {
   }
 
   /**
-   * Required for Cloudflare
+   * Required for Cloudflare, Route 53 and Google Cloud DNS. Azure DNS uses zone_name.
    * @return zoneId
    */
   @jakarta.annotation.Nullable
